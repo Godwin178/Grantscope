@@ -250,5 +250,17 @@
     "name": "Giveth Winter QF Round",
     "notes": "Added to the registry 2026-11-28. Winter QF Round: nominations open Nov 19 – Dec 22, 2026 (11:59pm ET). Matching pool $50,000+, initiated by Wintermute. To join: create a GIVbacks-eligible project on Giveth, get nominated by a Givers NFT holder, and add wallet addresses for all supported networks (Ethereum, Gnosis, Optimism, Celo, Arbitrum, Polygon, Base). All projects in the round are GIVbacks eligible. Verified on giveth.io and the official Winter QF Round Guide.",
     "status": "open"
+  },
+  {
+    "chain": "Celo",
+    "funder": "Prezenti (for the Celo Community)",
+    "funds": "Grants for teams building on Celo (Ethereum L2): the Anchor pool for products with real traction (5,000+ daily transactions) and the Frontier pool for AI and agent-economy infrastructure on Celo mainnet. Paid in USDm (Mento dollar stablecoin on Celo), 20% on signing and 80% after verified milestones; KYC and a KarmaGAP profile required.",
+    "id": "prezenti-grants",
+    "lastVerified": "2026-11-28",
+    "link": "https://prezenti.xyz",
+    "maxAmount": "$25,000+ (Anchor) / $15,000+ (Frontier)",
+    "name": "Prezenti Grants (Celo)",
+    "notes": "Added to the registry 2026-11-28. Season 3 open Aug 12 – Dec 29, 2026. Anchor pool: stage-based grants ~$25K (10K–100K daily tx) to ~$50K (100K–500K daily tx), case-by-case above 500K daily tx; open applications via anchor.prezenti.xyz. Frontier pool: one-off grants $15,000+ USDm for AI/agent infrastructure with a working deployment on Celo mainnet (agent identity, agent-to-agent transactions, AI dev tooling, verification/trust, interoperability); apply via frontier.prezenti.xyz. Boost pool is invite-only. Caveat: high traction bar — Anchor needs 5,000+ daily transactions; Frontier needs a live Celo mainnet deployment used by other builders/agents. Note: prezenti.xyz/apply returns 404 — the real route is prezenti.xyz/grants. Verified live on prezenti.xyz and the official Anchor/Frontier forms.",
+    "status": "open"
   }
 ]
