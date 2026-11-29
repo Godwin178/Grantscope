@@ -24,6 +24,18 @@
     "status": "paused"
   },
   {
+    "chain": "Base",
+    "funder": "Base / Coinbase",
+    "funds": "One-month builder competition for tokenized stock products on Base — $100,000+ in USDC prizes across three tracks (Meme and Community Economies, Agentic Stock Finance, Programmable Stock Markets), plus partner prizes from o1 Exchange, Bankr, Stonks Exchange and more. Prizes, not a grant — judged on traction (50%), product quality (25%) and public build activity (25%).",
+    "id": "base-stocks-maxxing-season",
+    "lastVerified": "2026-11-29",
+    "link": "https://www.base.org/stocksmaxxing",
+    "maxAmount": "$100,000+ in prizes",
+    "name": "Base Stocks Maxxing Season",
+    "notes": "Added to the registry 2026-11-29. One-month competition, Nov 5 – Dec 12, 2026; submissions due Dec 12, 2026; winners announced after. Build a new tokenized-stock product on Base (app, agent, community or financial tool) or add a stock-linked feature to a live project; launching a token is optional. Enter by posting a public video demo on X tagging @buildonbase and submitting the official form. 18+, not resident in OFAC-sanctioned regions. Caveat: a competition, not a grant — prizes paid in USDC on Base, judged by a sponsor-chosen panel; partner programs run under each partner's own terms. Verified live on base.org/stocksmaxxing and the official rules.",
+    "status": "open"
+  },
+  {
     "chain": "Ethereum",
     "funder": "Ethereum Foundation",
     "funds": "Open-source public goods for the Ethereum ecosystem via wishlist and RFP items, plus direct inquiries.",
