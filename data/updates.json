@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-11-29",
+    "detail": "The Arbitrum Foundation's Security Program is open with rolling applications: it subsidises part of a professional smart contract audit for projects building on Arbitrum One or launching an Arbitrum chain, from a ~$7.8M pool (1.76M USDC + 25M ARB) running 12 months from Sep 28, 2026. Apply via the open form; the Audit Committee reviews on technical maturity, team, likelihood of success and Arbitrum fit, and matches approved projects with one of 13 approved firms (OpenZeppelin, Trail of Bits, Certora, Cyfrin, Nethermind and more). Eligible: pre-launch, migrating and growth-stage projects with audit-ready new or significantly modified code. Honest caveat: the subsidy is paid to the auditor, not to your team, no per-project amount or percentage is published, and approved projects must keep the audited code exclusive to Arbitrum for a set duration. Verified live on arbitrum.foundation/grants.",
+    "title": "New on the registry: Arbitrum Security Program — audit subsidies for Arbitrum builders (rolling)",
+    "url": "https://arbitrum.foundation/grants"
+  },
+  {
+    "date": "2026-11-29",
+    "detail": "ArbiFuel is the Arbitrum Foundation's gas fee sponsorship for early-stage teams shipping on Arbitrum: up to 1,000,000 sponsored transactions in the first year, capped at $10,000 in credits per team, so you can test and onboard users without worrying about gas costs. In-kind support, not cash. Verified live on arbitrum.foundation/grants (listed Active).",
+    "title": "New on the registry: ArbiFuel — up to $10,000 in gas credits for early-stage Arbitrum teams",
+    "url": "https://arbitrum.foundation/grants"
+  },
+  {
+    "date": "2026-11-29",
     "detail": "The Starknet Foundation's Seed Grants Program is open with rolling applications: up to $25,000 in STRK in non-dilutive funding for early-stage teams with an MVP or proof of concept building on Starknet (Ethereum's validity rollup). Apply via the grants submission form with a plan for using the funds within three months; a Foundation committee decides in about four weeks and KYC/KYB plus a signed grant agreement are required before payment. Honest caveat: Starknet uses Cairo, not Solidity — a Solidity codebase needs a Cairo build — and mature projects live on mainnet 3+ months with an established user base are not eligible (those go to Growth Grants). Verified live on starknet.io.",
     "title": "New on the registry: Starknet Seed Grants — up to $25,000 in STRK for early-stage teams (rolling)",
     "url": "https://www.starknet.io/grants/seed-grants/"
