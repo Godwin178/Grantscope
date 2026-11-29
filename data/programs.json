@@ -325,6 +325,18 @@
   },
   {
     "chain": "Arbitrum",
+    "funder": "Alchemy",
+    "funds": "Up to $500,000 in Alchemy infrastructure credits per team from a $10M pool, for teams building or migrating to an Arbitrum Orbit chain — covering the full infrastructure stack via Alchemy's Rollup-as-a-Service. In-kind credits, not cash.",
+    "id": "alchemy-arbitrum-grants",
+    "lastVerified": "2026-11-29",
+    "link": "https://arbitrum.foundation/grants",
+    "maxAmount": "Up to $500,000 in credits",
+    "name": "Alchemy–Arbitrum Grant Program",
+    "notes": "Added to the registry 2026-11-29. $10M pool for Arbitrum Orbit chain builders, launched Nov 2024; rolling applications via Alchemy's form, reviewed by Alchemy and the Arbitrum Foundation. Caveat: credits only — not redeemable for cash or crypto, applied to the team's Alchemy account for Alchemy services; participants need a live website, must add the Alchemy Certified Infrastructure badge, commit to at least one co-marketing initiative per year, and sign a 3-year Alchemy services agreement. Orbit chains only. Verified live on arbitrum.foundation/grants (listed Active) and Alchemy's official program terms.",
+    "status": "open"
+  },
+  {
+    "chain": "Arbitrum",
     "funder": "Arbitrum Foundation",
     "funds": "12-week mentorship program for early-stage teams building on Arbitrum One or Robinhood Chain, with fundraising support, hands-on execution sessions, investor access, and up to $100,000 in prizes for the top-performing teams at Demo Day. Mentorship-first — the money is prizes, not a grant.",
     "id": "arbitrum-mentorship-cohort-2",
