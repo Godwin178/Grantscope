@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-11-29",
+    "detail": "Circle relaunched its Developer Grants program in 2026, focused on teams building on Arc (Circle's stablecoin-native, EVM-compatible L1, mainnet live since Sep 16, 2026) and the Circle Developer Platform: milestone-based USDC grants for agentic payments, stablecoin FX, P2P payments, treasury management, prediction markets, and lending/borrowing. Grants run $10,000–$100,000 in USDC (most land $10,000–$20,000; $5,000 possible for early-stage work), paid as milestones are met, with co-marketing, technical guidance and a possible Circle Ventures referral. Rolling applications via the Circle grants portal, no deadline, decision in about 6 weeks. You need a working product, a roadmap showing Arc and Circle products at the core of your architecture, and at least one Circle integration you can demo on video. Honest caveat: this is an Arc/USDC program, not Base/Ethereum/BNB — your product must be built around USDC settlement on Arc — and finalists face a technical review plus screenings. Verified live on circle.com/grant.",
+    "title": "New on the registry: Circle Developer Grants — $10,000–$100,000 in USDC for teams building on Arc",
+    "url": "https://www.circle.com/grant"
+  },
+  {
+    "date": "2026-11-29",
     "detail": "Polymarket runs a Builders Program with $2.5M+ in grants for developers building apps, tools and experiments on its prediction market (Polygon): trading terminals, analytics, portfolio managers, AI decision tools, media products, and DeFi primitives built on prediction-market positions. The most active builders also earn weekly USDC rewards based on the order volume their apps route. Join by creating a builder profile, attaching Builder Codes to every order, and applying to get verified onto the public Builder Leaderboard. Rolling applications, no deadline. Honest caveat: grants are discretionary and traction-based — Polymarket publishes no per-grant sizes and no list of recipients — and the leaderboard is dominated by high-volume integrations (top builder $168.5M monthly volume). Builders must also tell Polymarket before any token launch or lose their builder badge. Verified live on builders.polymarket.com and docs.polymarket.com.",
     "title": "New on the registry: Polymarket Builders Program — $2.5M+ in grants for apps, tools and experiments on Polymarket",
     "url": "https://builders.polymarket.com"
