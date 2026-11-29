@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-11-29",
+    "detail": "The Arbitrum Foundation's Mentorship Program is back for Cohort 2, in collaboration with Robinhood Chain: a 12-week program for early-stage teams building on Arbitrum One or Robinhood Chain, with fundraising support, hands-on execution sessions, investor access, and up to $100,000 in prizes for the top-performing teams at Demo Day. Applications close Dec 6, 2026; kickoff Jan 5, 2027; Demo Day Mar 25, 2027. Apply with a working prototype, MVP, testnet deployment or early live product — pre-seed/seed teams committed to Arbitrum One or Robinhood Chain. Honest caveat: mentorship-first, not a grant — prizes are awarded at the Foundation's sole discretion, subject to KYC/sanctions screening and a legal agreement that may include milestones/KPIs and investment rights; very selective (900+ applied for Cohort 1, 10 presented at Demo Day). Verified on the official Arbitrum Foundation blog.",
+    "title": "New on the registry: Arbitrum Mentorship Program Cohort 2 — up to $100,000 in prizes, applications close Dec 6",
+    "url": "https://blog.arbitrum.foundation/arbitrum-mentorship-program-cohort-2-applications-now-open/"
+  },
+  {
+    "date": "2026-11-29",
     "detail": "The Arbitrum Foundation's Security Program is open with rolling applications: it subsidises part of a professional smart contract audit for projects building on Arbitrum One or launching an Arbitrum chain, from a ~$7.8M pool (1.76M USDC + 25M ARB) running 12 months from Sep 28, 2026. Apply via the open form; the Audit Committee reviews on technical maturity, team, likelihood of success and Arbitrum fit, and matches approved projects with one of 13 approved firms (OpenZeppelin, Trail of Bits, Certora, Cyfrin, Nethermind and more). Eligible: pre-launch, migrating and growth-stage projects with audit-ready new or significantly modified code. Honest caveat: the subsidy is paid to the auditor, not to your team, no per-project amount or percentage is published, and approved projects must keep the audited code exclusive to Arbitrum for a set duration. Verified live on arbitrum.foundation/grants.",
     "title": "New on the registry: Arbitrum Security Program — audit subsidies for Arbitrum builders (rolling)",
     "url": "https://arbitrum.foundation/grants"

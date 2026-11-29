@@ -310,5 +310,17 @@
     "name": "ArbiFuel (Arbitrum gas sponsorship)",
     "notes": "Added to the registry 2026-11-29. Gas Fee Sponsorship Program from the Arbitrum Foundation for early-stage teams shipping on Arbitrum: up to 1,000,000 sponsored transactions in the first year, capped at $10,000 in credits per team. In-kind support, not cash. Verified live on arbitrum.foundation/grants (listed Active).",
     "status": "open"
+  },
+  {
+    "chain": "Arbitrum",
+    "funder": "Arbitrum Foundation",
+    "funds": "12-week mentorship program for early-stage teams building on Arbitrum One or Robinhood Chain, with fundraising support, hands-on execution sessions, investor access, and up to $100,000 in prizes for the top-performing teams at Demo Day. Mentorship-first — the money is prizes, not a grant.",
+    "id": "arbitrum-mentorship-cohort-2",
+    "lastVerified": "2026-11-29",
+    "link": "https://blog.arbitrum.foundation/arbitrum-mentorship-program-cohort-2-applications-now-open/",
+    "maxAmount": "Up to $100,000 in prizes",
+    "name": "Arbitrum Mentorship Program — Cohort 2",
+    "notes": "Added to the registry 2026-11-29. Cohort 2 open, applications close Dec 6, 2026; 12-week program in collaboration with Robinhood Chain, kickoff Jan 5, 2027, Demo Day Mar 25, 2027. For pre-seed/seed teams with a working prototype, MVP, testnet deployment or early live product, committed to building on Arbitrum One or Robinhood Chain. Caveat: prizes awarded at the Foundation's sole discretion, subject to KYC/sanctions screening and a legal agreement that may include milestones/KPIs and investment rights; very selective — 900+ teams applied for Cohort 1, 10 presented at Demo Day. Verified on the official Arbitrum Foundation blog.",
+    "status": "open"
   }
 ]
