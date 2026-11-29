@@ -36,6 +36,18 @@
     "status": "open"
   },
   {
+    "chain": "Base",
+    "funder": "Base / Coinbase",
+    "funds": "Grants of $1,000 to $5,000 for community leaders and creators focused on Base culture — leaders of meme communities on Base, admins running trading communities, content creators posting about Base culture and memes, and event hosts. Recipients also get a direct line to the Base team and a place in a Telegram group with Base team members and community leaders.",
+    "id": "base-trencher-grants",
+    "lastVerified": "2026-11-29",
+    "link": "https://x.com/base/status/2114709790471389318",
+    "maxAmount": "$1,000 – $5,000",
+    "name": "Base Trencher Grants",
+    "notes": "Added to the registry 2026-11-29. Announced by Base on its official X account 2026-10-26; @base summarised all three Base grant tracks 2026-10-30 (Builder up to $5,000, Creator up to $4,000, Trencher up to $5,000). Rolling applications via the Google Form linked in the official thread (form live and accepting responses as of 2026-11-29, created inside Coinbase); no deadline published. Application asks for a Base wallet address, 2-3 links showing contribution to trading culture on Base, and 2-3 commitments for the next 3 months. Caveat: for community/culture leaders and creators, not for building products — and discretionary: Base alone decides recipients and amounts, winners pass identity verification and an internal policy review. Verified via the official @base announcement (Bing-indexed X text; X itself returned 403 in the browser) and the live application form.",
+    "status": "open"
+  },
+  {
     "chain": "Ethereum",
     "funder": "Ethereum Foundation",
     "funds": "Open-source public goods for the Ethereum ecosystem via wishlist and RFP items, plus direct inquiries.",

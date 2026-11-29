@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-11-29",
+    "detail": "Base's third grant track, announced on its official X account on Oct 26, 2026: Trencher Grants pay $1,000 to $5,000 to leaders of meme communities on Base, admins running trading communities, content creators posting about Base culture and memes, and event hosts. Recipients also get a direct line to the Base team and a Telegram group with Base team members and community leaders. Apply via the Google Form linked in the official announcement thread — the form is still live and accepting responses, with no deadline published. It asks for a Base wallet address, 2-3 links showing your contribution to trading culture on Base, and 2-3 commitments for the next 3 months. Honest caveat: this is for community and culture work, not for building a product, and it is discretionary — Base alone decides who receives a grant and how much, and winners must pass identity verification and an internal policy review. Verified via Base's official announcement and the live application form.",
+    "title": "New on the registry: Base Trencher Grants — $1,000–$5,000 for Base community leaders and culture creators",
+    "url": "https://x.com/base/status/2114709790471389318"
+  },
+  {
+    "date": "2026-11-29",
     "detail": "Alchemy runs a $10M grant program for teams building or migrating to an Arbitrum Orbit chain: up to $500,000 in Alchemy infrastructure credits per team, covering the full stack via Alchemy's Rollup-as-a-Service. Rolling applications via Alchemy's form, reviewed by Alchemy and the Arbitrum Foundation; the program is listed Active on the Arbitrum Foundation's grants hub. Honest caveat: credits only — not cash, not redeemable for crypto, applied to your Alchemy account for Alchemy services — and participants need a live website, must display the Alchemy Certified Infrastructure badge, commit to at least one co-marketing initiative a year, and sign a 3-year Alchemy services agreement. Orbit chains only. Verified on arbitrum.foundation/grants and Alchemy's official program terms.",
     "title": "New on the registry: Alchemy–Arbitrum Grant Program — up to $500,000 in infrastructure credits for Orbit chain teams",
     "url": "https://arbitrum.foundation/grants"
