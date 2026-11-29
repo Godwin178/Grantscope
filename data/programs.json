@@ -358,5 +358,17 @@
     "name": "Arbitrum Mentorship Program — Cohort 2",
     "notes": "Added to the registry 2026-11-29. Cohort 2 open, applications close Dec 6, 2026; 12-week program in collaboration with Robinhood Chain, kickoff Jan 5, 2027, Demo Day Mar 25, 2027. For pre-seed/seed teams with a working prototype, MVP, testnet deployment or early live product, committed to building on Arbitrum One or Robinhood Chain. Caveat: prizes awarded at the Foundation's sole discretion, subject to KYC/sanctions screening and a legal agreement that may include milestones/KPIs and investment rights; very selective — 900+ teams applied for Cohort 1, 10 presented at Demo Day. Verified on the official Arbitrum Foundation blog.",
     "status": "open"
+  },
+  {
+    "chain": "Polygon",
+    "funder": "Polymarket",
+    "funds": "Grants from a $2.5M+ pool for developers building apps, tools and experiments on Polymarket (prediction market on Polygon) — trading terminals, analytics, portfolio managers, AI decision tools, media products, and DeFi primitives built on prediction-market positions. Plus weekly USDC rewards for the most active builders based on routed order volume. Grants go to the best teams by product innovation and traction.",
+    "id": "polymarket-builders-program",
+    "lastVerified": "2026-11-29",
+    "link": "https://builders.polymarket.com",
+    "maxAmount": "$2.5M+ pool (per-grant amounts not published)",
+    "name": "Polymarket Builders Program",
+    "notes": "Added to the registry 2026-11-29. Rolling applications; no deadline. Join by creating a builder profile and attaching Builder Codes to every order your app routes to Polymarket, then apply and get verified to appear on the public Builder Leaderboard. Caveat: grants are discretionary and traction-based — Polymarket publishes no per-grant sizes and no list of grant recipients — and the leaderboard is dominated by high-volume integrations (top builder $168.5M monthly volume). Also: tell Polymarket before any token launch or lose the builder badge. Verified live on builders.polymarket.com and docs.polymarket.com.",
+    "status": "open"
   }
 ]
