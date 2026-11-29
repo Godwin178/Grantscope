@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-11-29",
+    "detail": "The Starknet Foundation's Seed Grants Program is open with rolling applications: up to $25,000 in STRK in non-dilutive funding for early-stage teams with an MVP or proof of concept building on Starknet (Ethereum's validity rollup). Apply via the grants submission form with a plan for using the funds within three months; a Foundation committee decides in about four weeks and KYC/KYB plus a signed grant agreement are required before payment. Honest caveat: Starknet uses Cairo, not Solidity — a Solidity codebase needs a Cairo build — and mature projects live on mainnet 3+ months with an established user base are not eligible (those go to Growth Grants). Verified live on starknet.io.",
+    "title": "New on the registry: Starknet Seed Grants — up to $25,000 in STRK for early-stage teams (rolling)",
+    "url": "https://www.starknet.io/grants/seed-grants/"
+  },
+  {
+    "date": "2026-11-29",
+    "detail": "The Starknet Foundation's Growth Grants Program is open with rolling applications: up to $1,000,000 in non-dilutive STRK funding for later-stage teams with a live, reliable product and significant onchain traction on Starknet. Categories include Innovation, Ecosystem Integration, Content & Creator, \"The Next Billion\" (onboarding), Bitcoin Builder (Starknet–Bitcoin cross-chain), and Other. Expect a rigorous review with interviews and a decision in about a month; KYC and a signed grant agreement are required. Honest caveat: this is for mature teams only — early-stage teams should apply to Seed Grants instead — and Starknet uses Cairo, not Solidity. Verified live on starknet.io.",
+    "title": "New on the registry: Starknet Growth Grants — up to $1,000,000 in STRK for live products with traction",
+    "url": "https://www.starknet.io/grants/growth-grants/"
+  },
+  {
     "date": "2026-11-28",
     "detail": "Prezenti runs Celo's direct grants program (Season 3, open Aug 12 – Dec 29, 2026): the Anchor pool funds products with real traction on Celo — stage-based grants from ~$25,000 (10K–100K daily transactions) to ~$50,000 (100K–500K daily transactions), case-by-case above that. The Frontier pool offers one-off grants of $15,000+ in USDm for AI and agent-economy infrastructure live on Celo mainnet. Grants are paid 20% on signing and 80% after verified milestones; KYC and a KarmaGAP profile are required. Honest caveat: the traction bar is high — Anchor needs 5,000+ daily transactions and Frontier needs a working Celo mainnet deployment. Apply via prezenti.xyz/grants (the /apply URL 404s). Verified live on prezenti.xyz and the official Anchor/Frontier forms.",
     "title": "New on the registry: Prezenti Grants — Celo Season 3 open until Dec 29 ($25,000+ Anchor, $15,000+ Frontier)",

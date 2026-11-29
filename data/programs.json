@@ -120,6 +120,30 @@
     "status": "between-rounds"
   },
   {
+    "chain": "Starknet",
+    "funder": "Starknet Foundation",
+    "funds": "Non-dilutive grants up to $25,000 in STRK for early-stage teams with an MVP or proof of concept building on Starknet (Ethereum's validity rollup). Apply via the grants submission form; decisions in about four weeks; KYC/KYB required.",
+    "id": "starknet-seed-grants",
+    "lastVerified": "2026-11-29",
+    "link": "https://www.starknet.io/grants/seed-grants/",
+    "maxAmount": "Up to $25,000",
+    "name": "Starknet Seed Grants",
+    "notes": "Added to the registry 2026-11-29. Rolling applications, reviewed in rounds; no deadline. Requires an MVP or proof of concept, Starknet community involvement (or a past Starknet hackathon/builder program), and a plan for using the funds within three months. Mature projects live on mainnet 3+ months with an established user base are not eligible — those go to Growth Grants. Caveat: Starknet uses Cairo, not Solidity, so a Solidity codebase needs a Cairo build. Verified live on starknet.io.",
+    "status": "open"
+  },
+  {
+    "chain": "Starknet",
+    "funder": "Starknet Foundation",
+    "funds": "Non-dilutive grants up to $1,000,000 in STRK for later-stage teams with a live, reliable product and significant onchain traction on Starknet. Categories: Innovation, Ecosystem Integration, Content & Creator, \"The Next Billion\", Bitcoin Builder, and Other.",
+    "id": "starknet-growth-grants",
+    "lastVerified": "2026-11-29",
+    "link": "https://www.starknet.io/grants/growth-grants/",
+    "maxAmount": "Up to $1,000,000",
+    "name": "Starknet Growth Grants",
+    "notes": "Added to the registry 2026-11-29. Rolling applications with a rigorous review including interviews; decisions in about a month; KYC and a signed grant agreement required. For mature teams only — needs a live product with significant usage and strategic value to Starknet. Caveat: Starknet uses Cairo, not Solidity. Verified live on starknet.io.",
+    "status": "open"
+  },
+  {
     "chain": "Unichain",
     "funder": "Uniswap Foundation",
     "funds": "Grants for developers and projects building on Unichain (Uniswap's L2).",
