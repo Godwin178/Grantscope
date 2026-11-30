@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-11-29",
+    "detail": "The dYdX Foundation runs a Grants Program for work that improves dYdX and grows trading activity on dYdX Chain: tooling, infrastructure, AI agents, yield products, prediction markets, research, and ecosystem growth. Rolling applications with no deadline — apply via the form on the official program site, a Grants Lead screens and interviews, and the committee reviews approved grants within 48 hours; expect about three weeks from application to decision. Grantees sign a contributor agreement, complete KYC, and are paid in USDC or DYDX against milestones. The program has funded 234 grants worth $14M+ across 50 rounds; many grants are ongoing monthly service contracts, and smaller one-off grants include a $3,000 integration. No per-grant cap is published. Honest caveat: dYdX Chain is a Cosmos-based appchain, not EVM — a Solidity codebase does not deploy there — and the program actively renews or ends grants on impact and cost, so bring a lean, cost-justified budget. Verified live on dydxgrants.com, the official program site.",
+    "title": "New on the registry: dYdX Grants Program — rolling grants for dYdX Chain builders (234 grants, $14M+ awarded)",
+    "url": "https://www.dydxgrants.com/"
+  },
+  {
+    "date": "2026-11-29",
     "detail": "Circle relaunched its Developer Grants program in 2026, focused on teams building on Arc (Circle's stablecoin-native, EVM-compatible L1, mainnet live since Sep 16, 2026) and the Circle Developer Platform: milestone-based USDC grants for agentic payments, stablecoin FX, P2P payments, treasury management, prediction markets, and lending/borrowing. Grants run $10,000–$100,000 in USDC (most land $10,000–$20,000; $5,000 possible for early-stage work), paid as milestones are met, with co-marketing, technical guidance and a possible Circle Ventures referral. Rolling applications via the Circle grants portal, no deadline, decision in about 6 weeks. You need a working product, a roadmap showing Arc and Circle products at the core of your architecture, and at least one Circle integration you can demo on video. Honest caveat: this is an Arc/USDC program, not Base/Ethereum/BNB — your product must be built around USDC settlement on Arc — and finalists face a technical review plus screenings. Verified live on circle.com/grant.",
     "title": "New on the registry: Circle Developer Grants — $10,000–$100,000 in USDC for teams building on Arc",
     "url": "https://www.circle.com/grant"

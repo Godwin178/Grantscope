@@ -280,7 +280,7 @@
     "funder": "Shutter DAO",
     "funds": "Retroactive grants for completed, verifiable work that materially advances a Shutter priority on BNB Chain — currently an encrypted-mempool deployment. Not funding for future plans or generic research.",
     "id": "shutter-dao-impact-pilot",
-    "lastVerified": "2026-11-26",
+    "lastVerified": "2026-11-29",
     "link": "https://forum.bnbchain.org/t/shutter-dao-impact-pilot-round-2-retroactive-grants-for-completed-bnb-chain-contributions/5731",
     "maxAmount": "Not published",
     "name": "Shutter DAO Impact Pilot",
@@ -292,7 +292,7 @@
     "funder": "Giveth",
     "funds": "Quadratic funding round for public goods: donations matched from a $50,000+ pool, distributed by quadratic funding. No direct application form — projects get in when a Givers NFT holder nominates them.",
     "id": "giveth-winter-qf",
-    "lastVerified": "2026-11-28",
+    "lastVerified": "2026-11-29",
     "link": "https://giveth.io",
     "maxAmount": "$50,000+ matching pool",
     "name": "Giveth Winter QF Round",
@@ -304,7 +304,7 @@
     "funder": "Prezenti (for the Celo Community)",
     "funds": "Grants for teams building on Celo (Ethereum L2): the Anchor pool for products with real traction (5,000+ daily transactions) and the Frontier pool for AI and agent-economy infrastructure on Celo mainnet. Paid in USDm (Mento dollar stablecoin on Celo), 20% on signing and 80% after verified milestones; KYC and a KarmaGAP profile required.",
     "id": "prezenti-grants",
-    "lastVerified": "2026-11-28",
+    "lastVerified": "2026-11-29",
     "link": "https://prezenti.xyz",
     "maxAmount": "$25,000+ (Anchor) / $15,000+ (Frontier)",
     "name": "Prezenti Grants (Celo)",
@@ -381,6 +381,18 @@
     "maxAmount": "$5,000 – $100,000",
     "name": "Circle Developer Grants",
     "notes": "Added to the registry 2026-11-29. Relaunched in 2026 with a milestone-driven approach, focused on Arc and the Circle Developer Platform. Rolling applications via the Circle grants portal (circle.questbook.app); no deadline; typical decision about 6 weeks. Amounts $10,000–$100,000 in USDC (Circle's FAQ also lists $5,000 for early-stage work); most grants land $10,000–$20,000, $25,000+ needs demonstrated traction, $100,000 is exceptional. Requires a working product (not an idea), a technical roadmap showing Arc/Circle products at the core of the architecture, and at least one demonstrable Circle integration; Arc must be, or be planned as, the settlement layer for USDC. First 2026 cohort already selected. Caveat: Arc is a separate EVM-compatible L1 (mainnet launched Sep 16, 2026), not Base/Ethereum/BNB — a Solidity codebase deploys, but the product must be built around USDC/Arc settlement. Verified live on circle.com/grant.",
+    "status": "open"
+  },
+  {
+    "chain": "dYdX Chain",
+    "funder": "dYdX Foundation",
+    "funds": "Grants for work that improves the dYdX user experience, grows trading activity, and strengthens the security and reliability of dYdX Chain — tooling, infrastructure, AI agents, yield products, prediction markets, research, and ecosystem growth. Apply any time via the online form; a Grants Lead screens, interviews, and sends approved grants to a committee for a 48-hour review; about three weeks from application to decision. Grantees sign a contributor agreement, complete KYC, and are paid in USDC or DYDX against milestones.",
+    "id": "dydx-grants",
+    "lastVerified": "2026-11-29",
+    "link": "https://www.dydxgrants.com/",
+    "maxAmount": "Varies (no published cap)",
+    "name": "dYdX Grants Program",
+    "notes": "Added to the registry 2026-11-29. Rolling applications, no deadline. 234 grants funded, $14M+ awarded across 50 funding rounds to date; ~$9.2M funded the program in Aug 2025 (~$3M USDC + 5.8M DYDX in committee capital as of Jan 2026). 2026 priorities: tooling, infrastructure, AI agents, yield-generating strategies, prediction markets, high-impact research. Many grants are ongoing monthly service contracts (e.g. $30,000/month indexer operation); smaller one-off grants include a $3,000 integration. Caveat: dYdX Chain is a Cosmos-based appchain, not EVM — a Solidity codebase does not deploy there; grants fund work on or for dYdX v4, and the program actively renews or ends grants on impact and cost. Verified live on dydxgrants.com (official program site; the Foundation's dydx.foundation/grants page returned 403 to the text fetcher).",
     "status": "open"
   }
 ]
