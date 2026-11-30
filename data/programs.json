@@ -4,12 +4,12 @@
     "funder": "Base / Coinbase",
     "funds": "Small grants for builders shipping products that are live on Base only. Retroactive and proactive builder rewards for early-stage projects.",
     "id": "base-builder-grants",
-    "lastVerified": "2026-11-26",
-    "link": null,
+    "lastVerified": "2026-11-29",
+    "link": "https://docs.base.org/get-started/builders",
     "maxAmount": "Up to $5,000",
     "name": "Base Builder Grants",
-    "notes": "Season 2 opened 2026-10-27. Project must be live on Base to qualify.",
-    "status": "open"
+    "notes": "Season 2 opened 2026-10-27. Round 2 has now closed — the application form linked from Base's docs returns 'Round 2 of Builder Grant Program is now closed. Please look out on X when we open up our Round 3 of applications.' Round 3 has not opened yet; apply to be included in the next cohort when it opens. Project must be live on Base to qualify.",
+    "status": "paused"
   },
   {
     "chain": "Base",

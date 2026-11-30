@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-11-29",
+    "detail": "Base's Builder Grant Program Round 2 has closed. The application form linked from Base's docs (docs.base.org/get-started/builders) now reads 'Round 2 of Builder Grant Program is now closed. Please look out on X when we open up our Round 3 of applications.' Round 3 has not opened yet — Base's docs still list up to $5,000 in grants plus go-to-market and product support for teams live on Base, and invite builders to apply to be included in the next cohort when it opens. Season 2 opened Oct 27, 2026. Verified live on the official Base docs page and the application form.",
+    "title": "Base Builder Grants Round 2 closed — Round 3 not open yet",
+    "url": "https://docs.base.org/get-started/builders"
+  },
+  {
+    "date": "2026-11-29",
     "detail": "The Arbitrum Foundation runs a Stablecoin Growth Program for protocols that make USDG their primary stablecoin on Arbitrum — lending, yield, AMMs and payments apps. Eligible teams hold at least $1M in stablecoin balances, run a live product with audited contracts, and commit at least $1M of TVL to USDG. Approved teams get performance-based incentives that scale with USDG TVL, plus co-marketing, ecosystem intros and technical support. The first 10 teams to reach $10M in USDG TVL (30-day average) each receive 200K ARB from a 2M ARB prize pool. Apply via the form linked from the official Arbitrum Foundation grants page; applying takes a few minutes and the Foundation works directly with each approved team. Honest caveat: a high bar — $1M+ in stablecoin balances and a live audited product are required, and the rewards are performance-based ARB incentives, not upfront cash. Verified live on arbitrum.foundation/grants (listed Active) and the official Arbitrum Foundation blog.",
     "title": "New on the registry: Arbitrum Stablecoin Growth Program — 2M ARB prize pool for USDG-first protocols on Arbitrum",
     "url": "https://arbitrum.foundation/grants"
