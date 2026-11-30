@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-11-30",
+    "detail": "The Arbitrum Foundation runs a Dune Credit Program for analysts creating or maintaining public Dune dashboards covering the Arbitrum ecosystem: selected analysts receive a capped monthly allocation of Dune credits. It is listed Active on the official Arbitrum Foundation grants hub. Honest caveat: credits only — not cash — and it is for dashboard analysts, not for shipping a product. Verified live on arbitrum.foundation/grants.",
+    "title": "New on the registry: Arbitrum Dune Credit Program — Dune credits for public Arbitrum dashboards",
+    "url": "https://arbitrum.foundation/grants"
+  },
+  {
+    "date": "2026-11-30",
     "detail": "Horizen runs a Builder Ecosystem Fund (Season 2, with Thrive) for privacy-first DeFi apps on Horizen — an EVM-native L3 built on Base — where privacy is a working feature. Core app RFPs fund a private borrow-lend protocol and private agentic trading vaults at up to $150,000 each in USDC, tranched against a technical milestone rooted in the core privacy capability, a completed security audit, and demonstrated mainnet usage. Strong in-house privacy engineering is a selection criterion, and teams are expected to integrate ZEN into their tokenomics. Honest caveat: as of today the official fund page says applications are currently closed — Season 2 intake is paused, not ended — so this one is on the watchlist, and GrantScope will flag it here the moment applications reopen. Verified live on horizen.io/builder-fund and the official Horizen blog.",
     "title": "New on the registry: Horizen Builder Ecosystem Fund — up to $150,000 for privacy-first DeFi on Horizen (applications currently closed)",
     "url": "https://horizen.io/builder-fund"

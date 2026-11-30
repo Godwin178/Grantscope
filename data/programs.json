@@ -337,6 +337,18 @@
   },
   {
     "chain": "Arbitrum",
+    "funder": "Arbitrum Foundation",
+    "funds": "Capped monthly allocation of Dune credits for analysts creating or maintaining public Dune dashboards covering the Arbitrum ecosystem. In-kind credits, not cash.",
+    "id": "arbitrum-dune-credit-program",
+    "lastVerified": "2026-11-30",
+    "link": "https://arbitrum.foundation/grants",
+    "maxAmount": "Capped monthly Dune credits",
+    "name": "Arbitrum Dune Credit Program",
+    "notes": "Added to the registry 2026-11-30. Listed Active on the official Arbitrum Foundation grants hub: the Foundation supports analysts creating or maintaining public Dune dashboards covering the Arbitrum ecosystem, with a capped monthly allocation of Dune credits. Caveat: credits only — not cash — and for dashboard analysts, not for shipping a product. Verified live on arbitrum.foundation/grants (listed Active).",
+    "status": "open"
+  },
+  {
+    "chain": "Arbitrum",
     "funder": "Alchemy",
     "funds": "Up to $500,000 in Alchemy infrastructure credits per team from a $10M pool, for teams building or migrating to an Arbitrum Orbit chain — covering the full infrastructure stack via Alchemy's Rollup-as-a-Service. In-kind credits, not cash.",
     "id": "alchemy-arbitrum-grants",
