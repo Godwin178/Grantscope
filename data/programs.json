@@ -406,5 +406,17 @@
     "name": "dYdX Grants Program",
     "notes": "Added to the registry 2026-11-29. Rolling applications, no deadline. 234 grants funded, $14M+ awarded across 50 funding rounds to date; ~$9.2M funded the program in Aug 2025 (~$3M USDC + 5.8M DYDX in committee capital as of Jan 2026). 2026 priorities: tooling, infrastructure, AI agents, yield-generating strategies, prediction markets, high-impact research. Many grants are ongoing monthly service contracts (e.g. $30,000/month indexer operation); smaller one-off grants include a $3,000 integration. Caveat: dYdX Chain is a Cosmos-based appchain, not EVM — a Solidity codebase does not deploy there; grants fund work on or for dYdX v4, and the program actively renews or ends grants on impact and cost. Verified live on dydxgrants.com (official program site; the Foundation's dydx.foundation/grants page returned 403 to the text fetcher).",
     "status": "open"
+  },
+  {
+    "chain": "Horizen",
+    "funder": "Horizen Foundation",
+    "funds": "Milestone-based grants up to $150,000 in USDC for privacy-first DeFi apps on Horizen — an EVM-native L3 built on Base — where privacy is a working feature: private borrow-lend protocols, private agentic trading vaults, and other core apps in the private onchain finance cluster. Funding is tranched against a technical milestone rooted in the core privacy capability, a completed security audit, and demonstrated mainnet usage.",
+    "id": "horizen-builder-ecosystem-fund",
+    "lastVerified": "2026-11-30",
+    "link": "https://horizen.io/builder-fund",
+    "maxAmount": "Up to $150,000",
+    "name": "Horizen Builder Ecosystem Fund",
+    "notes": "Added to the registry 2026-11-30. Season 2 (Horizen x Thrive) funds core ecosystem apps at up to $150,000 each; strong in-house privacy engineering is a selection criterion, and teams are expected to integrate ZEN into their tokenomics and join the ZEN staking rewards pool. As of 2026-11-30 the official fund page states 'Applications are currently closed. Please check back again soon.' — Season 2 intake is paused, not ended; GrantScope will flag it when applications reopen. Caveat: privacy-first only — RFPs ask for a private borrow-lend protocol and private agentic trading vaults, and most funded projects share protocol fees with the ZEN staking pool. Verified live on horizen.io/builder-fund and the official Horizen blog (Season 2 core app RFPs, Aug 27, 2026).",
+    "status": "paused"
   }
 ]

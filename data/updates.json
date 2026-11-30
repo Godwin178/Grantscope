@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-30",
+    "detail": "Horizen runs a Builder Ecosystem Fund (Season 2, with Thrive) for privacy-first DeFi apps on Horizen — an EVM-native L3 built on Base — where privacy is a working feature. Core app RFPs fund a private borrow-lend protocol and private agentic trading vaults at up to $150,000 each in USDC, tranched against a technical milestone rooted in the core privacy capability, a completed security audit, and demonstrated mainnet usage. Strong in-house privacy engineering is a selection criterion, and teams are expected to integrate ZEN into their tokenomics. Honest caveat: as of today the official fund page says applications are currently closed — Season 2 intake is paused, not ended — so this one is on the watchlist, and GrantScope will flag it here the moment applications reopen. Verified live on horizen.io/builder-fund and the official Horizen blog.",
+    "title": "New on the registry: Horizen Builder Ecosystem Fund — up to $150,000 for privacy-first DeFi on Horizen (applications currently closed)",
+    "url": "https://horizen.io/builder-fund"
+  },
+  {
     "date": "2026-11-29",
     "detail": "Base's Builder Grant Program Round 2 has closed. The application form linked from Base's docs (docs.base.org/get-started/builders) now reads 'Round 2 of Builder Grant Program is now closed. Please look out on X when we open up our Round 3 of applications.' Round 3 has not opened yet — Base's docs still list up to $5,000 in grants plus go-to-market and product support for teams live on Base, and invite builders to apply to be included in the next cohort when it opens. Season 2 opened Oct 27, 2026. Verified live on the official Base docs page and the application form.",
     "title": "Base Builder Grants Round 2 closed — Round 3 not open yet",
