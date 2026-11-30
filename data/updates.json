@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-11-29",
+    "detail": "The Arbitrum Foundation runs a Stablecoin Growth Program for protocols that make USDG their primary stablecoin on Arbitrum — lending, yield, AMMs and payments apps. Eligible teams hold at least $1M in stablecoin balances, run a live product with audited contracts, and commit at least $1M of TVL to USDG. Approved teams get performance-based incentives that scale with USDG TVL, plus co-marketing, ecosystem intros and technical support. The first 10 teams to reach $10M in USDG TVL (30-day average) each receive 200K ARB from a 2M ARB prize pool. Apply via the form linked from the official Arbitrum Foundation grants page; applying takes a few minutes and the Foundation works directly with each approved team. Honest caveat: a high bar — $1M+ in stablecoin balances and a live audited product are required, and the rewards are performance-based ARB incentives, not upfront cash. Verified live on arbitrum.foundation/grants (listed Active) and the official Arbitrum Foundation blog.",
+    "title": "New on the registry: Arbitrum Stablecoin Growth Program — 2M ARB prize pool for USDG-first protocols on Arbitrum",
+    "url": "https://arbitrum.foundation/grants"
+  },
+  {
+    "date": "2026-11-29",
     "detail": "The dYdX Foundation runs a Grants Program for work that improves dYdX and grows trading activity on dYdX Chain: tooling, infrastructure, AI agents, yield products, prediction markets, research, and ecosystem growth. Rolling applications with no deadline — apply via the form on the official program site, a Grants Lead screens and interviews, and the committee reviews approved grants within 48 hours; expect about three weeks from application to decision. Grantees sign a contributor agreement, complete KYC, and are paid in USDC or DYDX against milestones. The program has funded 234 grants worth $14M+ across 50 rounds; many grants are ongoing monthly service contracts, and smaller one-off grants include a $3,000 integration. No per-grant cap is published. Honest caveat: dYdX Chain is a Cosmos-based appchain, not EVM — a Solidity codebase does not deploy there — and the program actively renews or ends grants on impact and cost, so bring a lean, cost-justified budget. Verified live on dydxgrants.com, the official program site.",
     "title": "New on the registry: dYdX Grants Program — rolling grants for dYdX Chain builders (234 grants, $14M+ awarded)",
     "url": "https://www.dydxgrants.com/"
