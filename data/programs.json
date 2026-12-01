@@ -454,5 +454,17 @@
     "name": "Horizen Builder Ecosystem Fund",
     "notes": "Added to the registry 2026-11-30. Season 2 (Horizen x Thrive) funds core ecosystem apps at up to $150,000 each; strong in-house privacy engineering is a selection criterion, and teams are expected to integrate ZEN into their tokenomics and join the ZEN staking rewards pool. As of 2026-11-30 the official fund page states 'Applications are currently closed. Please check back again soon.' — Season 2 intake is paused, not ended; GrantScope will flag it when applications reopen. Caveat: privacy-first only — RFPs ask for a private borrow-lend protocol and private agentic trading vaults, and most funded projects share protocol fees with the ZEN staking pool. Verified live on horizen.io/builder-fund and the official Horizen blog (Season 2 core app RFPs, Aug 27, 2026).",
     "status": "paused"
+  },
+  {
+    "chain": "Taiko",
+    "funder": "Taiko Labs",
+    "funds": "Milestone-based, non-dilutive grants for developers, researchers and builders on Taiko (Ethereum-equivalent based rollup) — DeFi, AI, RWA, SocialFi, gaming and beyond. Rolling applications across six tracks, reviewed by the Grants Council.",
+    "id": "taiko-grant-program",
+    "lastVerified": "2026-11-30",
+    "link": "https://taiko.xyz/grant-program",
+    "maxAmount": "$25M fund (per-grant amounts not published)",
+    "name": "Taiko Grant Program",
+    "notes": "Added to the registry 2026-11-30. Grant Cycle 3: $25M 2025 Grant Fund; rolling applications via the form on taiko.xyz/grant-program, reviewed by the Grants Council on a rolling basis; no deadline. Six tracks — DeFi, AI, RWA, SocialFi, Gaming, Other — all open on an ongoing basis. Milestone-based and non-dilutive. Requires open-source smart contract and frontend code from inception, KYC/KYB and a signed legal agreement; dApps must choose Taiko as one of their first platforms. Caveat: Taiko is an Ethereum L2 (based rollup) — a Solidity codebase deploys, but the product must launch on Taiko among its first chains; no per-grant amounts published. Verified live on the official Taiko grants page.",
+    "status": "open"
   }
 ]

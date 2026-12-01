@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-11-30",
+    "detail": "Taiko Labs runs a Grant Program for developers, researchers and builders on Taiko (an Ethereum-equivalent based rollup): Grant Cycle 3 is a $25M 2025 Grant Fund, with rolling applications across six tracks — DeFi, AI, RWA, SocialFi, Gaming and Other — all open on an ongoing basis, reviewed by the Grants Council. Grants are milestone-based and non-dilutive, for groundbreaking ideas in DeFi, AI, RWA, SocialFi, gaming and beyond. Apply via the form on taiko.xyz/grant-program. Honest caveat: smart contract and frontend code must be open source from inception, KYC/KYB and a signed legal agreement apply, dApps must choose Taiko as one of their first platforms, and no per-grant amounts are published — so a Solidity codebase deploys on Taiko, but the product must launch there among its first chains. Verified live on the official Taiko grants page.",
+    "title": "New on the registry: Taiko Grant Program — $25M fund, rolling applications across six tracks",
+    "url": "https://taiko.xyz/grant-program"
+  },
+  {
+    "date": "2026-11-30",
     "detail": "Protocol Defence runs a $1,000,000 Security Fund for high-caliber teams: selected teams receive a full smart contract audit — automated review, fuzzing and exhaustive invariant testing, with professional auditor oversight — ahead of launches, upgrades, integrations or TVL-bearing deployments. Rolling applications via the form on protocoldefence.com/grants. It is chain-agnostic and DeFi-focused, so contracts on Ethereum, Base or BNB Chain qualify. Honest caveat: this is audit coverage, not a cash grant — and it is awarded selectively, with no per-project cap or launch date published. Verified live on the official Protocol Defence grants page.",
     "title": "New on the registry: Protocol Defence Security Fund — $1M in audit grant coverage (rolling)",
     "url": "https://www.protocoldefence.com/grants/"
