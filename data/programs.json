@@ -85,6 +85,18 @@
   },
   {
     "chain": "Ethereum",
+    "funder": "Protocol Defence",
+    "funds": "Audit grant coverage from a $1,000,000 security fund: a full Protocol Defence smart contract audit — automated review, fuzzing and exhaustive invariant testing, plus professional auditor oversight — for selected teams preparing launches, upgrades, integrations or TVL-bearing deployments. Not a cash grant — the support is the audit itself.",
+    "id": "protocol-defence-security-fund",
+    "lastVerified": "2026-11-30",
+    "link": "https://www.protocoldefence.com/grants/",
+    "maxAmount": "$1,000,000 fund (per-project amount not published)",
+    "name": "Protocol Defence Security Fund",
+    "notes": "Added to the registry 2026-11-30. $1M in security audit grants from Protocol Defence (DeFi security firm; clients include Synthetix and Valantis). Rolling applications via the form on protocoldefence.com/grants — share team, website and contact details; repository access and audit context collected after intake. Selected teams receive a full audit with two competing teams and an exhaustive invariant suite. Chain-agnostic and DeFi-focused, so contracts on Ethereum, Base or BNB Chain qualify. Caveat: not a cash grant — the grant is audit coverage, awarded selectively to high-caliber teams where it reduces launch or TVL risk; no per-project cap or launch date published. Verified live on the official Protocol Defence grants page.",
+    "status": "open"
+  },
+  {
+    "chain": "Ethereum",
     "funder": "CoW DAO",
     "funds": "Grants for SDKs, integrations, solver tooling and research that advance CoW Protocol — intent-based trading and batch auctions on Ethereum mainnet. Apply by posting on the CoW forum; the Grants Committee votes on Snapshot over three days.",
     "id": "cow-dao-grants",

@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-11-30",
+    "detail": "Protocol Defence runs a $1,000,000 Security Fund for high-caliber teams: selected teams receive a full smart contract audit — automated review, fuzzing and exhaustive invariant testing, with professional auditor oversight — ahead of launches, upgrades, integrations or TVL-bearing deployments. Rolling applications via the form on protocoldefence.com/grants. It is chain-agnostic and DeFi-focused, so contracts on Ethereum, Base or BNB Chain qualify. Honest caveat: this is audit coverage, not a cash grant — and it is awarded selectively, with no per-project cap or launch date published. Verified live on the official Protocol Defence grants page.",
+    "title": "New on the registry: Protocol Defence Security Fund — $1M in audit grant coverage (rolling)",
+    "url": "https://www.protocoldefence.com/grants/"
+  },
+  {
+    "date": "2026-11-30",
     "detail": "FailSafe (with Chainstack) runs a Security Grant for early-stage Web3 teams: up to $25,000 per project, or up to 50% of audit costs, toward a professional smart contract audit by the FailSafe team — including actionable recommendations and a follow-up verification that fixes were properly implemented. Rolling applications via getfailsafe.com/apply, reviewed on a rolling basis. It is chain-agnostic, so contracts on Base, Ethereum or BNB Chain all qualify. Honest caveat: this is an audit subsidy, not a cash grant — the support is the audit itself — and the grant is limited, awarded to teams showing high potential impact and commitment to security. Verified live on the official Chainstack blog and the live FailSafe application page.",
     "title": "New on the registry: FailSafe Security Grant — up to $25,000 toward a smart contract audit (rolling)",
     "url": "https://chainstack.com/failsafe-security-grant/"
