@@ -73,6 +73,18 @@
   },
   {
     "chain": "Ethereum",
+    "funder": "FailSafe (with Chainstack)",
+    "funds": "Subsidy of up to $25,000 per project, or up to 50% of audit costs, toward a professional smart contract audit by the FailSafe team — plus actionable recommendations and a follow-up verification that fixes were implemented. Not a cash grant — the support is the audit itself, subsidised toward its cost.",
+    "id": "failsafe-security-grant",
+    "lastVerified": "2026-11-30",
+    "link": "https://chainstack.com/failsafe-security-grant/",
+    "maxAmount": "Up to $25,000 or 50% of audit costs",
+    "name": "FailSafe Security Grant",
+    "notes": "Added to the registry 2026-11-30. Launched Aug 25, 2025 with Chainstack. Rolling applications via getfailsafe.com/apply, reviewed on a rolling basis. For early-stage Web3 startups preparing to launch tokens, dApps or protocols, and builders deploying smart contracts that will hold user funds or enable critical functionality. Chain-agnostic — applies to contracts on any chain, including Base, Ethereum and BNB Chain. Caveat: not a cash grant — the grant is a FailSafe audit, subsidised up to $25,000 or 50% of costs; the grant is limited and awarded to teams showing high potential impact and commitment to security. Verified live on the official Chainstack blog and the live FailSafe application page.",
+    "status": "open"
+  },
+  {
+    "chain": "Ethereum",
     "funder": "CoW DAO",
     "funds": "Grants for SDKs, integrations, solver tooling and research that advance CoW Protocol — intent-based trading and batch auctions on Ethereum mainnet. Apply by posting on the CoW forum; the Grants Committee votes on Snapshot over three days.",
     "id": "cow-dao-grants",

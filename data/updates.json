@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-11-30",
+    "detail": "FailSafe (with Chainstack) runs a Security Grant for early-stage Web3 teams: up to $25,000 per project, or up to 50% of audit costs, toward a professional smart contract audit by the FailSafe team — including actionable recommendations and a follow-up verification that fixes were properly implemented. Rolling applications via getfailsafe.com/apply, reviewed on a rolling basis. It is chain-agnostic, so contracts on Base, Ethereum or BNB Chain all qualify. Honest caveat: this is an audit subsidy, not a cash grant — the support is the audit itself — and the grant is limited, awarded to teams showing high potential impact and commitment to security. Verified live on the official Chainstack blog and the live FailSafe application page.",
+    "title": "New on the registry: FailSafe Security Grant — up to $25,000 toward a smart contract audit (rolling)",
+    "url": "https://chainstack.com/failsafe-security-grant/"
+  },
+  {
+    "date": "2026-11-30",
     "detail": "The Arbitrum Foundation runs a Dune Credit Program for analysts creating or maintaining public Dune dashboards covering the Arbitrum ecosystem: selected analysts receive a capped monthly allocation of Dune credits. It is listed Active on the official Arbitrum Foundation grants hub. Honest caveat: credits only — not cash — and it is for dashboard analysts, not for shipping a product. Verified live on arbitrum.foundation/grants.",
     "title": "New on the registry: Arbitrum Dune Credit Program — Dune credits for public Arbitrum dashboards",
     "url": "https://arbitrum.foundation/grants"
