@@ -1,4 +1,4 @@
-export type ChainId = "ethereum" | "base" | "bsc";
+export type ChainId = "ethereum" | "base" | "bsc" | "taiko";
 
 export interface ChainInfo {
   id: ChainId;
@@ -30,9 +30,16 @@ export const CHAINS: Record<ChainId, ChainInfo> = {
     explorerBase: "https://bsc.blockscout.com",
     nativeSymbol: "BNB",
   },
+  taiko: {
+    id: "taiko",
+    label: "Taiko",
+    apiBase: "https://blockscoutapi.mainnet.taiko.xyz/api/v2",
+    explorerBase: "https://blockscoutapi.mainnet.taiko.xyz",
+    nativeSymbol: "ETH",
+  },
 };
 
-export const CHAIN_LIST: ChainInfo[] = [CHAINS.ethereum, CHAINS.base, CHAINS.bsc];
+export const CHAIN_LIST: ChainInfo[] = [CHAINS.ethereum, CHAINS.base, CHAINS.bsc, CHAINS.taiko];
 
 export function isValidAddress(value: string): boolean {
   return /^0x[0-9a-fA-F]{40}$/.test(value.trim());

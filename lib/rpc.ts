@@ -5,8 +5,9 @@ import type { ChainId } from "./blockscout";
  *
  * Blockscout is the primary source for wallet data, but some of its
  * instances reject requests from some networks (base.blockscout.com
- * returns HTTP 403 from datacenter IPs; bsc.blockscout.com does not
- * answer API requests from them at all). When the explorer API is
+ * returns HTTP 403 from datacenter IPs; bsc.blockscout.com and
+ * blockscoutapi.mainnet.taiko.xyz do not answer API requests from them
+ * at all). When the explorer API is
  * unreachable we fall back to
  * plain JSON-RPC against public endpoints: native balance via
  * eth_getBalance and balances for a curated token list via eth_call
@@ -22,6 +23,13 @@ export const RPC_ENDPOINTS: Record<ChainId, string[]> = {
     "https://bsc-dataseed.bnbchain.org",
     "https://bsc-dataseed1.bnbchain.org",
     "https://bsc-rpc.publicnode.com",
+  ],
+  // All three verified live on 2026-12-01: eth_chainId returns
+  // 0x28c58 (167000), Taiko mainnet, native ETH.
+  taiko: [
+    "https://rpc.mainnet.taiko.xyz",
+    "https://rpc.taiko.xyz",
+    "https://taiko-rpc.publicnode.com",
   ],
 };
 
@@ -57,6 +65,18 @@ export const TOKEN_LISTS: Record<ChainId, TokenDef[]> = {
     { symbol: "CAKE", address: "0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82", decimals: 18 },
     { symbol: "ETH", address: "0x2170Ed0880ac9A755fd29B2688956BD959F933F8", decimals: 18 },
     { symbol: "DAI", address: "0x1AF3F329e8BE154074D8769D1FFa4eE058B1DBc3", decimals: 18 },
+  ],
+  // All four verified live via eth_call (symbol + decimals) against
+  // rpc.mainnet.taiko.xyz on 2026-12-01. USDC, WETH and TAIKO are the
+  // deployments listed under "Key Tokens" in Taiko's official
+  // contract-address docs; USDT is the canonical bridged deployment
+  // (symbol "USDT", name "Tether USD" on-chain). No canonical DAI
+  // deployment on Taiko mainnet was found, so DAI is not listed.
+  taiko: [
+    { symbol: "USDC", address: "0x07d83526730c7438048D55A4fc0b850e2aaB6f0b", decimals: 6 },
+    { symbol: "USDT", address: "0x2DEF195713CF4a606B49D07E520e22C17899a736", decimals: 6 },
+    { symbol: "WETH", address: "0xA51894664A773981C6C112C43ce576f315d5b1B6", decimals: 18 },
+    { symbol: "TAIKO", address: "0xA9d23408b9bA935c230493c40C73824Df71A0975", decimals: 18 },
   ],
 };
 
