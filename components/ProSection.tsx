@@ -55,7 +55,7 @@ const FEATURES = [
 
 const COMPARISON: { label: string; free: string; pro: string }[] = [
   { label: "Grant programs registry", free: "✓", pro: "✓" },
-  { label: "Wallet tracker (Base, Ethereum, BNB Chain)", free: "✓", pro: "✓" },
+  { label: "Wallet tracker (Base, Ethereum, BNB Chain, Taiko)", free: "✓", pro: "✓" },
   { label: "Funding-wallet watchlist (saved in your browser)", free: "✓", pro: "✓" },
   { label: "Instant alerts when a matching grant opens", free: "—", pro: "✓" },
   { label: "Deadline reminders (7 days & 1 day before close)", free: "—", pro: "✓" },
@@ -78,7 +78,7 @@ const FAQS = [
   },
   {
     q: "What does the free version include?",
-    a: "Everything GrantScope does today: the curated grant programs registry, the live wallet tracker for Base, Ethereum and BNB Smart Chain, and the browser-saved funding-wallet watchlist. Pro adds alerts, reminders and tracking on top.",
+    a: "Everything GrantScope does today: the curated grant programs registry, the live wallet tracker for Base, Ethereum, BNB Smart Chain and Taiko, and the browser-saved funding-wallet watchlist. Pro adds alerts, reminders and tracking on top.",
   },
 ];
 

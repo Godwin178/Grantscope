@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "GrantScope — Grant & Funding Transparency for Base, Ethereum and BNB Smart Chain",
+  title: "GrantScope — Grant & Funding Transparency for Base, Ethereum, BNB Smart Chain and Taiko",
   description:
-    "GrantScope is an open-source registry of grant programs and a live wallet tracker for funding transparency on Base, Ethereum and BNB Smart Chain.",
+    "GrantScope is an open-source registry of grant programs and a live wallet tracker for funding transparency on Base, Ethereum, BNB Smart Chain and Taiko.",
 };
 
 export default function RootLayout({
@@ -19,8 +19,8 @@ export default function RootLayout({
           <div className="container">
             <div className="brand">🔭 GrantScope</div>
             <p className="tagline">
-              Open grant &amp; funding transparency for Base, Ethereum and
-              BNB Smart Chain.
+              Open grant &amp; funding transparency for Base, Ethereum,
+              BNB Smart Chain and Taiko.
             </p>
             <nav className="site-nav">
               <a href="/">Registry &amp; tracker</a>

@@ -14,8 +14,8 @@ export default function TermsPage() {
       <h2>What GrantScope is</h2>
       <p>
         GrantScope is a grant-information and tracking service. It keeps a
-        curated registry of grant programs for builders on Base, Ethereum
-        and BNB Smart Chain, a wallet tracker for funding transparency, and
+        curated registry of grant programs for builders on Base, Ethereum,
+        BNB Smart Chain and Taiko, a wallet tracker for funding transparency, and
         a feed of grant updates. GrantScope is operated by Okhiku Godwin
         (Nigeria) under the business name GrantScope.
       </p>
