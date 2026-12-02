@@ -204,6 +204,18 @@
     "status": "open"
   },
   {
+    "chain": "Unichain",
+    "funder": "Uniswap Foundation",
+    "funds": "Subsidy of up to 100% of a professional smart contract audit for teams building in the Uniswap ecosystem — Uniswap v4 hooks, Unichain deployments and broader Uniswap ecosystem projects — via Areta's curated marketplace of vetted audit firms. Not a cash grant — the subsidy covers the audit cost.",
+    "id": "uniswap-foundation-security-fund",
+    "lastVerified": "2026-12-02",
+    "link": "https://developers.uniswap.org/docs/ecosystem/builder-support/get-funded",
+    "maxAmount": "Up to 100% of audit costs",
+    "name": "Uniswap Foundation Security Fund (UFSF)",
+    "notes": "Added to the registry 2026-12-02. $1.2M fund run with Areta; monthly cohorts (Cohort 1 Nov 2024, Cohort 2 Feb-Mar 2025, then monthly cohorts through 2025; 25+ projects supported). Apply via the live Areta form (areta.fillout.com/ufsf-projects); selected projects get competitive quotes from 25 vetted audit firms and end-to-end guidance, with no platform or sourcing fees. Caveat: audit subsidy, not a cash grant — the support is the audit itself — and no current-cohort cut-off date is published on the official governance thread (latest visible post is the December 2025 cohort), so check the application form for the current cohort date. Verified live on the official Uniswap Developers funding page (updated 2026-11-17) and the official Uniswap governance announcement thread.",
+    "status": "open"
+  },
+  {
     "chain": "Ink",
     "funder": "Ink Foundation",
     "funds": "Spark grants for builders launching apps and infrastructure on Ink (Kraken's L2).",

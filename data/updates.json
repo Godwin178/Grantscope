@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-02",
+    "detail": "The Uniswap Foundation runs a Security Fund (UFSF) with Areta for teams building in the Uniswap ecosystem — Uniswap v4 hooks, Unichain deployments and broader Uniswap ecosystem projects: selected teams get up to 100% of a professional smart contract audit covered, with competitive quotes from 25 vetted audit firms, end-to-end guidance and no platform or sourcing fees. The $1.2M fund runs in monthly cohorts and has supported 25+ projects. Apply via the live Areta form (areta.fillout.com/ufsf-projects). Honest caveat: this is an audit subsidy, not a cash grant — the support is the audit itself — and no current-cohort cut-off date is published on the official governance thread, so check the application form for the current cohort date. Verified live on the official Uniswap Developers funding page (updated 2026-11-17) and the official Uniswap governance announcement thread.",
+    "title": "New on the registry: Uniswap Foundation Security Fund — up to 100% of your audit covered (monthly cohorts)",
+    "url": "https://developers.uniswap.org/docs/ecosystem/builder-support/get-funded"
+  },
+  {
     "date": "2026-11-30",
     "detail": "Taiko Labs runs a Grant Program for developers, researchers and builders on Taiko (an Ethereum-equivalent based rollup): Grant Cycle 3 is a $25M 2025 Grant Fund, with rolling applications across six tracks — DeFi, AI, RWA, SocialFi, Gaming and Other — all open on an ongoing basis, reviewed by the Grants Council. Grants are milestone-based and non-dilutive, for groundbreaking ideas in DeFi, AI, RWA, SocialFi, gaming and beyond. Apply via the form on taiko.xyz/grant-program. Honest caveat: smart contract and frontend code must be open source from inception, KYC/KYB and a signed legal agreement apply, dApps must choose Taiko as one of their first platforms, and no per-grant amounts are published — so a Solidity codebase deploys on Taiko, but the product must launch there among its first chains. Verified live on the official Taiko grants page.",
     "title": "New on the registry: Taiko Grant Program — $25M fund, rolling applications across six tracks",
