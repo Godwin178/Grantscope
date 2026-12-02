@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-02",
+    "detail": "Base's Creator Grant Program Round 3 is open: up to $4,000 for independent creators already making content about Base \u2014 writers, streamers, podcasters, video creators and educators covering Base in their own language. The application form linked from Base's official docs is live and accepting responses again (verified 2026-12-02 on docs.base.org and on the live form itself; a GrantScope creator application was submitted the same day and confirmed recorded). Round 2 had closed and the form was paused until today. Apply to be included in the next cohort via the form on the official docs page. Honest caveat: grants are awarded at Base's sole discretion, winners pass identity verification and tax checks, and a grant agreement applies \u2014 and Base's Builder Grants Round 3 is still closed, so this reopening is for creators only.",
+    "title": "Base Creator Grants Round 3 is open \u2014 up to $4,000 for creators covering Base",
+    "url": "https://docs.base.org/get-started/creators"
+  },
+  {
+    "date": "2026-12-02",
     "detail": "Rain runs a $5M grants program for developers building independent prediction-market platforms on its protocol, which is live on Arbitrum: $3M in development grants of up to $50,000 per project, plus $2M in daily ecosystem rewards, and builders keep a flat 0.5% share of the trading volume their platforms generate. The SDK is AI agent-ready and OpenClaw-compatible, so a platform can be launched from a single prompt. Register as a builder on rain.one to get the builder badge and SDK access, then apply for funding, marketing support and rewards \u2014 no deadline is published. Honest caveat: this is protocol-specific \u2014 grants fund prediction-market platforms built on Rain on Arbitrum, not general products \u2014 and payouts draw from Rain's token allocation. Verified live on the official Rain homepage, which still advertises the $5M program and an open funding application route.",
     "title": "New on the registry: Rain Grants Program \u2014 up to $50,000 to build prediction-market platforms on Arbitrum",
     "url": "https://www.rain.one/"

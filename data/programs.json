@@ -16,12 +16,12 @@
     "funder": "Base / Coinbase",
     "funds": "Grant support for independent creators already making content about Base \u2014 writers, streamers, podcasters, video creators and educators.",
     "id": "base-creator-grants",
-    "lastVerified": "2026-11-29",
+    "lastVerified": "2026-12-02",
     "link": "https://docs.base.org/get-started/creators",
     "maxAmount": "Up to $4,000",
     "name": "Base Creator Grants",
-    "notes": "Round 2 closed; the application form is paused and Round 3 has not opened yet. Apply to be included in the next cohort when it opens.",
-    "status": "paused"
+    "notes": "Round 3 opened 2026-12-02 — the application form linked from Base's docs is live and accepting responses (verified 2026-12-02 on the official docs page and the live form; a GrantScope creator application was submitted the same day and confirmed recorded). Round 2 closed. Apply to be included in the next cohort.",
+    "status": "open"
   },
   {
     "chain": "Base",
