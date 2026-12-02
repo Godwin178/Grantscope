@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-02",
+    "detail": "Correction: Base Creator Grants Round 3 is STILL OPEN. An earlier update today wrongly said the form had paused again — that came from a plain-text check that picked up the old Round 2 paused wording still embedded in the form's page data. A fresh check of the fully rendered form (2026-12-02 ~16:23 EST) shows the live application with all questions and a Submit button, and no paused message. Round 3 is open for independent creators covering Base — up to $4,000. A GrantScope creator application was submitted during the day and confirmed recorded. Honest caveat: grants are awarded at Base's sole discretion, winners pass identity verification and tax checks, and a grant agreement applies.",
+    "title": "Correction: Base Creator Grants Round 3 is still open",
+    "url": "https://docs.base.org/get-started/creators"
+  },
+  {
+    "date": "2026-12-02",
     "detail": "Base's Creator Grant Program Round 3 opened briefly today (2026-12-02) — the application form linked from Base's official docs went live and accepting responses, and a GrantScope creator application was submitted during the window and confirmed recorded — but the form paused again later the same day: it now reads 'We've currently paused taking applications for the Creator Grant program Round 2. Please look out on X to know when Round 3 will be opened.' Verified live on the official Google Form itself (checked directly, 2026-12-02 ~16:05 EST) and on docs.base.org/get-started/creators, which still links the form. Round 3 has not been announced as open on Base's docs page, so treat this as a brief, unannounced window that has now closed; GrantScope will flag it the moment the form reopens. Honest caveat: grants are awarded at Base's sole discretion, winners pass identity verification and tax checks, and a grant agreement applies.",
     "title": "Base Creator Grants Round 3 paused again — form closed hours after reopening",
     "url": "https://docs.base.org/get-started/creators"
