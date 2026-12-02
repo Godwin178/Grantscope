@@ -20,8 +20,8 @@
     "link": "https://docs.base.org/get-started/creators",
     "maxAmount": "Up to $4,000",
     "name": "Base Creator Grants",
-    "notes": "Round 3 opened 2026-12-02 — the application form linked from Base's docs is live and accepting responses (verified 2026-12-02 on the official docs page and the live form; a GrantScope creator application was submitted the same day and confirmed recorded). Round 2 closed. Apply to be included in the next cohort.",
-    "status": "open"
+    "notes": "Round 3 opened briefly on 2026-12-02 — the application form linked from Base's docs went live and accepting responses (a GrantScope creator application was submitted the same day and confirmed recorded) — but the form paused again later the same day (~15:35 EST): it now reads 'We've currently paused taking applications for the Creator Grant program Round 2. Please look out on X to know when Round 3 will be opened.' Round 2 closed. Apply to be included in the next cohort when the form reopens.",
+    "status": "paused"
   },
   {
     "chain": "Base",

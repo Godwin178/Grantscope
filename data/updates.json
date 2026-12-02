@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-02",
+    "detail": "Base's Creator Grant Program Round 3 opened briefly today (2026-12-02) — the application form linked from Base's official docs went live and accepting responses, and a GrantScope creator application was submitted during the window and confirmed recorded — but the form paused again later the same day: it now reads 'We've currently paused taking applications for the Creator Grant program Round 2. Please look out on X to know when Round 3 will be opened.' Verified live on the official Google Form itself (checked directly, 2026-12-02 ~16:05 EST) and on docs.base.org/get-started/creators, which still links the form. Round 3 has not been announced as open on Base's docs page, so treat this as a brief, unannounced window that has now closed; GrantScope will flag it the moment the form reopens. Honest caveat: grants are awarded at Base's sole discretion, winners pass identity verification and tax checks, and a grant agreement applies.",
+    "title": "Base Creator Grants Round 3 paused again — form closed hours after reopening",
+    "url": "https://docs.base.org/get-started/creators"
+  },
+  {
+    "date": "2026-12-02",
     "detail": "Base's Creator Grant Program Round 3 is open: up to $4,000 for independent creators already making content about Base \u2014 writers, streamers, podcasters, video creators and educators covering Base in their own language. The application form linked from Base's official docs is live and accepting responses again (verified 2026-12-02 on docs.base.org and on the live form itself; a GrantScope creator application was submitted the same day and confirmed recorded). Round 2 had closed and the form was paused until today. Apply to be included in the next cohort via the form on the official docs page. Honest caveat: grants are awarded at Base's sole discretion, winners pass identity verification and tax checks, and a grant agreement applies \u2014 and Base's Builder Grants Round 3 is still closed, so this reopening is for creators only.",
     "title": "Base Creator Grants Round 3 is open \u2014 up to $4,000 for creators covering Base",
     "url": "https://docs.base.org/get-started/creators"
