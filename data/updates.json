@@ -1,266 +1,272 @@
 [
   {
     "date": "2026-12-02",
-    "detail": "The Uniswap Foundation runs a Security Fund (UFSF) with Areta for teams building in the Uniswap ecosystem — Uniswap v4 hooks, Unichain deployments and broader Uniswap ecosystem projects: selected teams get up to 100% of a professional smart contract audit covered, with competitive quotes from 25 vetted audit firms, end-to-end guidance and no platform or sourcing fees. The $1.2M fund runs in monthly cohorts and has supported 25+ projects. Apply via the live Areta form (areta.fillout.com/ufsf-projects). Honest caveat: this is an audit subsidy, not a cash grant — the support is the audit itself — and no current-cohort cut-off date is published on the official governance thread, so check the application form for the current cohort date. Verified live on the official Uniswap Developers funding page (updated 2026-11-17) and the official Uniswap governance announcement thread.",
-    "title": "New on the registry: Uniswap Foundation Security Fund — up to 100% of your audit covered (monthly cohorts)",
+    "detail": "Rain runs a $5M grants program for developers building independent prediction-market platforms on its protocol, which is live on Arbitrum: $3M in development grants of up to $50,000 per project, plus $2M in daily ecosystem rewards, and builders keep a flat 0.5% share of the trading volume their platforms generate. The SDK is AI agent-ready and OpenClaw-compatible, so a platform can be launched from a single prompt. Register as a builder on rain.one to get the builder badge and SDK access, then apply for funding, marketing support and rewards \u2014 no deadline is published. Honest caveat: this is protocol-specific \u2014 grants fund prediction-market platforms built on Rain on Arbitrum, not general products \u2014 and payouts draw from Rain's token allocation. Verified live on the official Rain homepage, which still advertises the $5M program and an open funding application route.",
+    "title": "New on the registry: Rain Grants Program \u2014 up to $50,000 to build prediction-market platforms on Arbitrum",
+    "url": "https://www.rain.one/"
+  },
+  {
+    "date": "2026-12-02",
+    "detail": "The Uniswap Foundation runs a Security Fund (UFSF) with Areta for teams building in the Uniswap ecosystem \u2014 Uniswap v4 hooks, Unichain deployments and broader Uniswap ecosystem projects: selected teams get up to 100% of a professional smart contract audit covered, with competitive quotes from 25 vetted audit firms, end-to-end guidance and no platform or sourcing fees. The $1.2M fund runs in monthly cohorts and has supported 25+ projects. Apply via the live Areta form (areta.fillout.com/ufsf-projects). Honest caveat: this is an audit subsidy, not a cash grant \u2014 the support is the audit itself \u2014 and no current-cohort cut-off date is published on the official governance thread, so check the application form for the current cohort date. Verified live on the official Uniswap Developers funding page (updated 2026-11-17) and the official Uniswap governance announcement thread.",
+    "title": "New on the registry: Uniswap Foundation Security Fund \u2014 up to 100% of your audit covered (monthly cohorts)",
     "url": "https://developers.uniswap.org/docs/ecosystem/builder-support/get-funded"
   },
   {
     "date": "2026-11-30",
-    "detail": "Taiko Labs runs a Grant Program for developers, researchers and builders on Taiko (an Ethereum-equivalent based rollup): Grant Cycle 3 is a $25M 2025 Grant Fund, with rolling applications across six tracks — DeFi, AI, RWA, SocialFi, Gaming and Other — all open on an ongoing basis, reviewed by the Grants Council. Grants are milestone-based and non-dilutive, for groundbreaking ideas in DeFi, AI, RWA, SocialFi, gaming and beyond. Apply via the form on taiko.xyz/grant-program. Honest caveat: smart contract and frontend code must be open source from inception, KYC/KYB and a signed legal agreement apply, dApps must choose Taiko as one of their first platforms, and no per-grant amounts are published — so a Solidity codebase deploys on Taiko, but the product must launch there among its first chains. Verified live on the official Taiko grants page.",
-    "title": "New on the registry: Taiko Grant Program — $25M fund, rolling applications across six tracks",
+    "detail": "Taiko Labs runs a Grant Program for developers, researchers and builders on Taiko (an Ethereum-equivalent based rollup): Grant Cycle 3 is a $25M 2025 Grant Fund, with rolling applications across six tracks \u2014 DeFi, AI, RWA, SocialFi, Gaming and Other \u2014 all open on an ongoing basis, reviewed by the Grants Council. Grants are milestone-based and non-dilutive, for groundbreaking ideas in DeFi, AI, RWA, SocialFi, gaming and beyond. Apply via the form on taiko.xyz/grant-program. Honest caveat: smart contract and frontend code must be open source from inception, KYC/KYB and a signed legal agreement apply, dApps must choose Taiko as one of their first platforms, and no per-grant amounts are published \u2014 so a Solidity codebase deploys on Taiko, but the product must launch there among its first chains. Verified live on the official Taiko grants page.",
+    "title": "New on the registry: Taiko Grant Program \u2014 $25M fund, rolling applications across six tracks",
     "url": "https://taiko.xyz/grant-program"
   },
   {
     "date": "2026-11-30",
-    "detail": "Protocol Defence runs a $1,000,000 Security Fund for high-caliber teams: selected teams receive a full smart contract audit — automated review, fuzzing and exhaustive invariant testing, with professional auditor oversight — ahead of launches, upgrades, integrations or TVL-bearing deployments. Rolling applications via the form on protocoldefence.com/grants. It is chain-agnostic and DeFi-focused, so contracts on Ethereum, Base or BNB Chain qualify. Honest caveat: this is audit coverage, not a cash grant — and it is awarded selectively, with no per-project cap or launch date published. Verified live on the official Protocol Defence grants page.",
-    "title": "New on the registry: Protocol Defence Security Fund — $1M in audit grant coverage (rolling)",
+    "detail": "Protocol Defence runs a $1,000,000 Security Fund for high-caliber teams: selected teams receive a full smart contract audit \u2014 automated review, fuzzing and exhaustive invariant testing, with professional auditor oversight \u2014 ahead of launches, upgrades, integrations or TVL-bearing deployments. Rolling applications via the form on protocoldefence.com/grants. It is chain-agnostic and DeFi-focused, so contracts on Ethereum, Base or BNB Chain qualify. Honest caveat: this is audit coverage, not a cash grant \u2014 and it is awarded selectively, with no per-project cap or launch date published. Verified live on the official Protocol Defence grants page.",
+    "title": "New on the registry: Protocol Defence Security Fund \u2014 $1M in audit grant coverage (rolling)",
     "url": "https://www.protocoldefence.com/grants/"
   },
   {
     "date": "2026-11-30",
-    "detail": "FailSafe (with Chainstack) runs a Security Grant for early-stage Web3 teams: up to $25,000 per project, or up to 50% of audit costs, toward a professional smart contract audit by the FailSafe team — including actionable recommendations and a follow-up verification that fixes were properly implemented. Rolling applications via getfailsafe.com/apply, reviewed on a rolling basis. It is chain-agnostic, so contracts on Base, Ethereum or BNB Chain all qualify. Honest caveat: this is an audit subsidy, not a cash grant — the support is the audit itself — and the grant is limited, awarded to teams showing high potential impact and commitment to security. Verified live on the official Chainstack blog and the live FailSafe application page.",
-    "title": "New on the registry: FailSafe Security Grant — up to $25,000 toward a smart contract audit (rolling)",
+    "detail": "FailSafe (with Chainstack) runs a Security Grant for early-stage Web3 teams: up to $25,000 per project, or up to 50% of audit costs, toward a professional smart contract audit by the FailSafe team \u2014 including actionable recommendations and a follow-up verification that fixes were properly implemented. Rolling applications via getfailsafe.com/apply, reviewed on a rolling basis. It is chain-agnostic, so contracts on Base, Ethereum or BNB Chain all qualify. Honest caveat: this is an audit subsidy, not a cash grant \u2014 the support is the audit itself \u2014 and the grant is limited, awarded to teams showing high potential impact and commitment to security. Verified live on the official Chainstack blog and the live FailSafe application page.",
+    "title": "New on the registry: FailSafe Security Grant \u2014 up to $25,000 toward a smart contract audit (rolling)",
     "url": "https://chainstack.com/failsafe-security-grant/"
   },
   {
     "date": "2026-11-30",
-    "detail": "The Arbitrum Foundation runs a Dune Credit Program for analysts creating or maintaining public Dune dashboards covering the Arbitrum ecosystem: selected analysts receive a capped monthly allocation of Dune credits. It is listed Active on the official Arbitrum Foundation grants hub. Honest caveat: credits only — not cash — and it is for dashboard analysts, not for shipping a product. Verified live on arbitrum.foundation/grants.",
-    "title": "New on the registry: Arbitrum Dune Credit Program — Dune credits for public Arbitrum dashboards",
+    "detail": "The Arbitrum Foundation runs a Dune Credit Program for analysts creating or maintaining public Dune dashboards covering the Arbitrum ecosystem: selected analysts receive a capped monthly allocation of Dune credits. It is listed Active on the official Arbitrum Foundation grants hub. Honest caveat: credits only \u2014 not cash \u2014 and it is for dashboard analysts, not for shipping a product. Verified live on arbitrum.foundation/grants.",
+    "title": "New on the registry: Arbitrum Dune Credit Program \u2014 Dune credits for public Arbitrum dashboards",
     "url": "https://arbitrum.foundation/grants"
   },
   {
     "date": "2026-11-30",
-    "detail": "Horizen runs a Builder Ecosystem Fund (Season 2, with Thrive) for privacy-first DeFi apps on Horizen — an EVM-native L3 built on Base — where privacy is a working feature. Core app RFPs fund a private borrow-lend protocol and private agentic trading vaults at up to $150,000 each in USDC, tranched against a technical milestone rooted in the core privacy capability, a completed security audit, and demonstrated mainnet usage. Strong in-house privacy engineering is a selection criterion, and teams are expected to integrate ZEN into their tokenomics. Honest caveat: as of today the official fund page says applications are currently closed — Season 2 intake is paused, not ended — so this one is on the watchlist, and GrantScope will flag it here the moment applications reopen. Verified live on horizen.io/builder-fund and the official Horizen blog.",
-    "title": "New on the registry: Horizen Builder Ecosystem Fund — up to $150,000 for privacy-first DeFi on Horizen (applications currently closed)",
+    "detail": "Horizen runs a Builder Ecosystem Fund (Season 2, with Thrive) for privacy-first DeFi apps on Horizen \u2014 an EVM-native L3 built on Base \u2014 where privacy is a working feature. Core app RFPs fund a private borrow-lend protocol and private agentic trading vaults at up to $150,000 each in USDC, tranched against a technical milestone rooted in the core privacy capability, a completed security audit, and demonstrated mainnet usage. Strong in-house privacy engineering is a selection criterion, and teams are expected to integrate ZEN into their tokenomics. Honest caveat: as of today the official fund page says applications are currently closed \u2014 Season 2 intake is paused, not ended \u2014 so this one is on the watchlist, and GrantScope will flag it here the moment applications reopen. Verified live on horizen.io/builder-fund and the official Horizen blog.",
+    "title": "New on the registry: Horizen Builder Ecosystem Fund \u2014 up to $150,000 for privacy-first DeFi on Horizen (applications currently closed)",
     "url": "https://horizen.io/builder-fund"
   },
   {
     "date": "2026-11-29",
-    "detail": "Base's Builder Grant Program Round 2 has closed. The application form linked from Base's docs (docs.base.org/get-started/builders) now reads 'Round 2 of Builder Grant Program is now closed. Please look out on X when we open up our Round 3 of applications.' Round 3 has not opened yet — Base's docs still list up to $5,000 in grants plus go-to-market and product support for teams live on Base, and invite builders to apply to be included in the next cohort when it opens. Season 2 opened Oct 27, 2026. Verified live on the official Base docs page and the application form.",
-    "title": "Base Builder Grants Round 2 closed — Round 3 not open yet",
+    "detail": "Base's Builder Grant Program Round 2 has closed. The application form linked from Base's docs (docs.base.org/get-started/builders) now reads 'Round 2 of Builder Grant Program is now closed. Please look out on X when we open up our Round 3 of applications.' Round 3 has not opened yet \u2014 Base's docs still list up to $5,000 in grants plus go-to-market and product support for teams live on Base, and invite builders to apply to be included in the next cohort when it opens. Season 2 opened Oct 27, 2026. Verified live on the official Base docs page and the application form.",
+    "title": "Base Builder Grants Round 2 closed \u2014 Round 3 not open yet",
     "url": "https://docs.base.org/get-started/builders"
   },
   {
     "date": "2026-11-29",
-    "detail": "The Arbitrum Foundation runs a Stablecoin Growth Program for protocols that make USDG their primary stablecoin on Arbitrum — lending, yield, AMMs and payments apps. Eligible teams hold at least $1M in stablecoin balances, run a live product with audited contracts, and commit at least $1M of TVL to USDG. Approved teams get performance-based incentives that scale with USDG TVL, plus co-marketing, ecosystem intros and technical support. The first 10 teams to reach $10M in USDG TVL (30-day average) each receive 200K ARB from a 2M ARB prize pool. Apply via the form linked from the official Arbitrum Foundation grants page; applying takes a few minutes and the Foundation works directly with each approved team. Honest caveat: a high bar — $1M+ in stablecoin balances and a live audited product are required, and the rewards are performance-based ARB incentives, not upfront cash. Verified live on arbitrum.foundation/grants (listed Active) and the official Arbitrum Foundation blog.",
-    "title": "New on the registry: Arbitrum Stablecoin Growth Program — 2M ARB prize pool for USDG-first protocols on Arbitrum",
+    "detail": "The Arbitrum Foundation runs a Stablecoin Growth Program for protocols that make USDG their primary stablecoin on Arbitrum \u2014 lending, yield, AMMs and payments apps. Eligible teams hold at least $1M in stablecoin balances, run a live product with audited contracts, and commit at least $1M of TVL to USDG. Approved teams get performance-based incentives that scale with USDG TVL, plus co-marketing, ecosystem intros and technical support. The first 10 teams to reach $10M in USDG TVL (30-day average) each receive 200K ARB from a 2M ARB prize pool. Apply via the form linked from the official Arbitrum Foundation grants page; applying takes a few minutes and the Foundation works directly with each approved team. Honest caveat: a high bar \u2014 $1M+ in stablecoin balances and a live audited product are required, and the rewards are performance-based ARB incentives, not upfront cash. Verified live on arbitrum.foundation/grants (listed Active) and the official Arbitrum Foundation blog.",
+    "title": "New on the registry: Arbitrum Stablecoin Growth Program \u2014 2M ARB prize pool for USDG-first protocols on Arbitrum",
     "url": "https://arbitrum.foundation/grants"
   },
   {
     "date": "2026-11-29",
-    "detail": "The dYdX Foundation runs a Grants Program for work that improves dYdX and grows trading activity on dYdX Chain: tooling, infrastructure, AI agents, yield products, prediction markets, research, and ecosystem growth. Rolling applications with no deadline — apply via the form on the official program site, a Grants Lead screens and interviews, and the committee reviews approved grants within 48 hours; expect about three weeks from application to decision. Grantees sign a contributor agreement, complete KYC, and are paid in USDC or DYDX against milestones. The program has funded 234 grants worth $14M+ across 50 rounds; many grants are ongoing monthly service contracts, and smaller one-off grants include a $3,000 integration. No per-grant cap is published. Honest caveat: dYdX Chain is a Cosmos-based appchain, not EVM — a Solidity codebase does not deploy there — and the program actively renews or ends grants on impact and cost, so bring a lean, cost-justified budget. Verified live on dydxgrants.com, the official program site.",
-    "title": "New on the registry: dYdX Grants Program — rolling grants for dYdX Chain builders (234 grants, $14M+ awarded)",
+    "detail": "The dYdX Foundation runs a Grants Program for work that improves dYdX and grows trading activity on dYdX Chain: tooling, infrastructure, AI agents, yield products, prediction markets, research, and ecosystem growth. Rolling applications with no deadline \u2014 apply via the form on the official program site, a Grants Lead screens and interviews, and the committee reviews approved grants within 48 hours; expect about three weeks from application to decision. Grantees sign a contributor agreement, complete KYC, and are paid in USDC or DYDX against milestones. The program has funded 234 grants worth $14M+ across 50 rounds; many grants are ongoing monthly service contracts, and smaller one-off grants include a $3,000 integration. No per-grant cap is published. Honest caveat: dYdX Chain is a Cosmos-based appchain, not EVM \u2014 a Solidity codebase does not deploy there \u2014 and the program actively renews or ends grants on impact and cost, so bring a lean, cost-justified budget. Verified live on dydxgrants.com, the official program site.",
+    "title": "New on the registry: dYdX Grants Program \u2014 rolling grants for dYdX Chain builders (234 grants, $14M+ awarded)",
     "url": "https://www.dydxgrants.com/"
   },
   {
     "date": "2026-11-29",
-    "detail": "Circle relaunched its Developer Grants program in 2026, focused on teams building on Arc (Circle's stablecoin-native, EVM-compatible L1, mainnet live since Sep 16, 2026) and the Circle Developer Platform: milestone-based USDC grants for agentic payments, stablecoin FX, P2P payments, treasury management, prediction markets, and lending/borrowing. Grants run $10,000–$100,000 in USDC (most land $10,000–$20,000; $5,000 possible for early-stage work), paid as milestones are met, with co-marketing, technical guidance and a possible Circle Ventures referral. Rolling applications via the Circle grants portal, no deadline, decision in about 6 weeks. You need a working product, a roadmap showing Arc and Circle products at the core of your architecture, and at least one Circle integration you can demo on video. Honest caveat: this is an Arc/USDC program, not Base/Ethereum/BNB — your product must be built around USDC settlement on Arc — and finalists face a technical review plus screenings. Verified live on circle.com/grant.",
-    "title": "New on the registry: Circle Developer Grants — $10,000–$100,000 in USDC for teams building on Arc",
+    "detail": "Circle relaunched its Developer Grants program in 2026, focused on teams building on Arc (Circle's stablecoin-native, EVM-compatible L1, mainnet live since Sep 16, 2026) and the Circle Developer Platform: milestone-based USDC grants for agentic payments, stablecoin FX, P2P payments, treasury management, prediction markets, and lending/borrowing. Grants run $10,000\u2013$100,000 in USDC (most land $10,000\u2013$20,000; $5,000 possible for early-stage work), paid as milestones are met, with co-marketing, technical guidance and a possible Circle Ventures referral. Rolling applications via the Circle grants portal, no deadline, decision in about 6 weeks. You need a working product, a roadmap showing Arc and Circle products at the core of your architecture, and at least one Circle integration you can demo on video. Honest caveat: this is an Arc/USDC program, not Base/Ethereum/BNB \u2014 your product must be built around USDC settlement on Arc \u2014 and finalists face a technical review plus screenings. Verified live on circle.com/grant.",
+    "title": "New on the registry: Circle Developer Grants \u2014 $10,000\u2013$100,000 in USDC for teams building on Arc",
     "url": "https://www.circle.com/grant"
   },
   {
     "date": "2026-11-29",
-    "detail": "Polymarket runs a Builders Program with $2.5M+ in grants for developers building apps, tools and experiments on its prediction market (Polygon): trading terminals, analytics, portfolio managers, AI decision tools, media products, and DeFi primitives built on prediction-market positions. The most active builders also earn weekly USDC rewards based on the order volume their apps route. Join by creating a builder profile, attaching Builder Codes to every order, and applying to get verified onto the public Builder Leaderboard. Rolling applications, no deadline. Honest caveat: grants are discretionary and traction-based — Polymarket publishes no per-grant sizes and no list of recipients — and the leaderboard is dominated by high-volume integrations (top builder $168.5M monthly volume). Builders must also tell Polymarket before any token launch or lose their builder badge. Verified live on builders.polymarket.com and docs.polymarket.com.",
-    "title": "New on the registry: Polymarket Builders Program — $2.5M+ in grants for apps, tools and experiments on Polymarket",
+    "detail": "Polymarket runs a Builders Program with $2.5M+ in grants for developers building apps, tools and experiments on its prediction market (Polygon): trading terminals, analytics, portfolio managers, AI decision tools, media products, and DeFi primitives built on prediction-market positions. The most active builders also earn weekly USDC rewards based on the order volume their apps route. Join by creating a builder profile, attaching Builder Codes to every order, and applying to get verified onto the public Builder Leaderboard. Rolling applications, no deadline. Honest caveat: grants are discretionary and traction-based \u2014 Polymarket publishes no per-grant sizes and no list of recipients \u2014 and the leaderboard is dominated by high-volume integrations (top builder $168.5M monthly volume). Builders must also tell Polymarket before any token launch or lose their builder badge. Verified live on builders.polymarket.com and docs.polymarket.com.",
+    "title": "New on the registry: Polymarket Builders Program \u2014 $2.5M+ in grants for apps, tools and experiments on Polymarket",
     "url": "https://builders.polymarket.com"
   },
   {
     "date": "2026-11-29",
-    "detail": "Base's third grant track, announced on its official X account on Oct 26, 2026: Trencher Grants pay $1,000 to $5,000 to leaders of meme communities on Base, admins running trading communities, content creators posting about Base culture and memes, and event hosts. Recipients also get a direct line to the Base team and a Telegram group with Base team members and community leaders. Apply via the Google Form linked in the official announcement thread — the form is still live and accepting responses, with no deadline published. It asks for a Base wallet address, 2-3 links showing your contribution to trading culture on Base, and 2-3 commitments for the next 3 months. Honest caveat: this is for community and culture work, not for building a product, and it is discretionary — Base alone decides who receives a grant and how much, and winners must pass identity verification and an internal policy review. Verified via Base's official announcement and the live application form.",
-    "title": "New on the registry: Base Trencher Grants — $1,000–$5,000 for Base community leaders and culture creators",
+    "detail": "Base's third grant track, announced on its official X account on Oct 26, 2026: Trencher Grants pay $1,000 to $5,000 to leaders of meme communities on Base, admins running trading communities, content creators posting about Base culture and memes, and event hosts. Recipients also get a direct line to the Base team and a Telegram group with Base team members and community leaders. Apply via the Google Form linked in the official announcement thread \u2014 the form is still live and accepting responses, with no deadline published. It asks for a Base wallet address, 2-3 links showing your contribution to trading culture on Base, and 2-3 commitments for the next 3 months. Honest caveat: this is for community and culture work, not for building a product, and it is discretionary \u2014 Base alone decides who receives a grant and how much, and winners must pass identity verification and an internal policy review. Verified via Base's official announcement and the live application form.",
+    "title": "New on the registry: Base Trencher Grants \u2014 $1,000\u2013$5,000 for Base community leaders and culture creators",
     "url": "https://x.com/base/status/2114709790471389318"
   },
   {
     "date": "2026-11-29",
-    "detail": "Alchemy runs a $10M grant program for teams building or migrating to an Arbitrum Orbit chain: up to $500,000 in Alchemy infrastructure credits per team, covering the full stack via Alchemy's Rollup-as-a-Service. Rolling applications via Alchemy's form, reviewed by Alchemy and the Arbitrum Foundation; the program is listed Active on the Arbitrum Foundation's grants hub. Honest caveat: credits only — not cash, not redeemable for crypto, applied to your Alchemy account for Alchemy services — and participants need a live website, must display the Alchemy Certified Infrastructure badge, commit to at least one co-marketing initiative a year, and sign a 3-year Alchemy services agreement. Orbit chains only. Verified on arbitrum.foundation/grants and Alchemy's official program terms.",
-    "title": "New on the registry: Alchemy–Arbitrum Grant Program — up to $500,000 in infrastructure credits for Orbit chain teams",
+    "detail": "Alchemy runs a $10M grant program for teams building or migrating to an Arbitrum Orbit chain: up to $500,000 in Alchemy infrastructure credits per team, covering the full stack via Alchemy's Rollup-as-a-Service. Rolling applications via Alchemy's form, reviewed by Alchemy and the Arbitrum Foundation; the program is listed Active on the Arbitrum Foundation's grants hub. Honest caveat: credits only \u2014 not cash, not redeemable for crypto, applied to your Alchemy account for Alchemy services \u2014 and participants need a live website, must display the Alchemy Certified Infrastructure badge, commit to at least one co-marketing initiative a year, and sign a 3-year Alchemy services agreement. Orbit chains only. Verified on arbitrum.foundation/grants and Alchemy's official program terms.",
+    "title": "New on the registry: Alchemy\u2013Arbitrum Grant Program \u2014 up to $500,000 in infrastructure credits for Orbit chain teams",
     "url": "https://arbitrum.foundation/grants"
   },
   {
     "date": "2026-11-29",
-    "detail": "Base is running Stocks Maxxing Season, a one-month builder competition for tokenized stock products on Base: $100,000+ in USDC rewards across three tracks — Meme and Community Economies, Agentic Stock Finance, and Programmable Stock Markets — plus partner prizes from o1 Exchange, Bankr, Stonks Exchange, BaseStonk, Feel.cash, Hydropump, Clanker and Sento. Build a new tokenized-stock product (app, agent, community or financial tool) or add a stock-linked feature to a live project; launching a token is optional. Enter with a public video demo on X tagging @buildonbase and the official submission form. Submissions due Dec 12, 2026. Honest caveat: a competition, not a grant — prizes are judged on traction (50%), product quality (25%) and public build activity (25%), paid in USDC on Base; entrants must be 18+ and not resident in OFAC-sanctioned regions. Verified on the official Base campaign page and rules.",
-    "title": "New on the registry: Base Stocks Maxxing Season — $100,000+ in prizes for tokenized stock products, submissions due Dec 12",
+    "detail": "Base is running Stocks Maxxing Season, a one-month builder competition for tokenized stock products on Base: $100,000+ in USDC rewards across three tracks \u2014 Meme and Community Economies, Agentic Stock Finance, and Programmable Stock Markets \u2014 plus partner prizes from o1 Exchange, Bankr, Stonks Exchange, BaseStonk, Feel.cash, Hydropump, Clanker and Sento. Build a new tokenized-stock product (app, agent, community or financial tool) or add a stock-linked feature to a live project; launching a token is optional. Enter with a public video demo on X tagging @buildonbase and the official submission form. Submissions due Dec 12, 2026. Honest caveat: a competition, not a grant \u2014 prizes are judged on traction (50%), product quality (25%) and public build activity (25%), paid in USDC on Base; entrants must be 18+ and not resident in OFAC-sanctioned regions. Verified on the official Base campaign page and rules.",
+    "title": "New on the registry: Base Stocks Maxxing Season \u2014 $100,000+ in prizes for tokenized stock products, submissions due Dec 12",
     "url": "https://www.base.org/stocksmaxxing"
   },
   {
     "date": "2026-11-29",
-    "detail": "The Arbitrum Foundation's Mentorship Program is back for Cohort 2, in collaboration with Robinhood Chain: a 12-week program for early-stage teams building on Arbitrum One or Robinhood Chain, with fundraising support, hands-on execution sessions, investor access, and up to $100,000 in prizes for the top-performing teams at Demo Day. Applications close Dec 6, 2026; kickoff Jan 5, 2027; Demo Day Mar 25, 2027. Apply with a working prototype, MVP, testnet deployment or early live product — pre-seed/seed teams committed to Arbitrum One or Robinhood Chain. Honest caveat: mentorship-first, not a grant — prizes are awarded at the Foundation's sole discretion, subject to KYC/sanctions screening and a legal agreement that may include milestones/KPIs and investment rights; very selective (900+ applied for Cohort 1, 10 presented at Demo Day). Verified on the official Arbitrum Foundation blog.",
-    "title": "New on the registry: Arbitrum Mentorship Program Cohort 2 — up to $100,000 in prizes, applications close Dec 6",
+    "detail": "The Arbitrum Foundation's Mentorship Program is back for Cohort 2, in collaboration with Robinhood Chain: a 12-week program for early-stage teams building on Arbitrum One or Robinhood Chain, with fundraising support, hands-on execution sessions, investor access, and up to $100,000 in prizes for the top-performing teams at Demo Day. Applications close Dec 6, 2026; kickoff Jan 5, 2027; Demo Day Mar 25, 2027. Apply with a working prototype, MVP, testnet deployment or early live product \u2014 pre-seed/seed teams committed to Arbitrum One or Robinhood Chain. Honest caveat: mentorship-first, not a grant \u2014 prizes are awarded at the Foundation's sole discretion, subject to KYC/sanctions screening and a legal agreement that may include milestones/KPIs and investment rights; very selective (900+ applied for Cohort 1, 10 presented at Demo Day). Verified on the official Arbitrum Foundation blog.",
+    "title": "New on the registry: Arbitrum Mentorship Program Cohort 2 \u2014 up to $100,000 in prizes, applications close Dec 6",
     "url": "https://blog.arbitrum.foundation/arbitrum-mentorship-program-cohort-2-applications-now-open/"
   },
   {
     "date": "2026-11-29",
     "detail": "The Arbitrum Foundation's Security Program is open with rolling applications: it subsidises part of a professional smart contract audit for projects building on Arbitrum One or launching an Arbitrum chain, from a ~$7.8M pool (1.76M USDC + 25M ARB) running 12 months from Sep 28, 2026. Apply via the open form; the Audit Committee reviews on technical maturity, team, likelihood of success and Arbitrum fit, and matches approved projects with one of 13 approved firms (OpenZeppelin, Trail of Bits, Certora, Cyfrin, Nethermind and more). Eligible: pre-launch, migrating and growth-stage projects with audit-ready new or significantly modified code. Honest caveat: the subsidy is paid to the auditor, not to your team, no per-project amount or percentage is published, and approved projects must keep the audited code exclusive to Arbitrum for a set duration. Verified live on arbitrum.foundation/grants.",
-    "title": "New on the registry: Arbitrum Security Program — audit subsidies for Arbitrum builders (rolling)",
+    "title": "New on the registry: Arbitrum Security Program \u2014 audit subsidies for Arbitrum builders (rolling)",
     "url": "https://arbitrum.foundation/grants"
   },
   {
     "date": "2026-11-29",
     "detail": "ArbiFuel is the Arbitrum Foundation's gas fee sponsorship for early-stage teams shipping on Arbitrum: up to 1,000,000 sponsored transactions in the first year, capped at $10,000 in credits per team, so you can test and onboard users without worrying about gas costs. In-kind support, not cash. Verified live on arbitrum.foundation/grants (listed Active).",
-    "title": "New on the registry: ArbiFuel — up to $10,000 in gas credits for early-stage Arbitrum teams",
+    "title": "New on the registry: ArbiFuel \u2014 up to $10,000 in gas credits for early-stage Arbitrum teams",
     "url": "https://arbitrum.foundation/grants"
   },
   {
     "date": "2026-11-29",
-    "detail": "The Starknet Foundation's Seed Grants Program is open with rolling applications: up to $25,000 in STRK in non-dilutive funding for early-stage teams with an MVP or proof of concept building on Starknet (Ethereum's validity rollup). Apply via the grants submission form with a plan for using the funds within three months; a Foundation committee decides in about four weeks and KYC/KYB plus a signed grant agreement are required before payment. Honest caveat: Starknet uses Cairo, not Solidity — a Solidity codebase needs a Cairo build — and mature projects live on mainnet 3+ months with an established user base are not eligible (those go to Growth Grants). Verified live on starknet.io.",
-    "title": "New on the registry: Starknet Seed Grants — up to $25,000 in STRK for early-stage teams (rolling)",
+    "detail": "The Starknet Foundation's Seed Grants Program is open with rolling applications: up to $25,000 in STRK in non-dilutive funding for early-stage teams with an MVP or proof of concept building on Starknet (Ethereum's validity rollup). Apply via the grants submission form with a plan for using the funds within three months; a Foundation committee decides in about four weeks and KYC/KYB plus a signed grant agreement are required before payment. Honest caveat: Starknet uses Cairo, not Solidity \u2014 a Solidity codebase needs a Cairo build \u2014 and mature projects live on mainnet 3+ months with an established user base are not eligible (those go to Growth Grants). Verified live on starknet.io.",
+    "title": "New on the registry: Starknet Seed Grants \u2014 up to $25,000 in STRK for early-stage teams (rolling)",
     "url": "https://www.starknet.io/grants/seed-grants/"
   },
   {
     "date": "2026-11-29",
-    "detail": "The Starknet Foundation's Growth Grants Program is open with rolling applications: up to $1,000,000 in non-dilutive STRK funding for later-stage teams with a live, reliable product and significant onchain traction on Starknet. Categories include Innovation, Ecosystem Integration, Content & Creator, \"The Next Billion\" (onboarding), Bitcoin Builder (Starknet–Bitcoin cross-chain), and Other. Expect a rigorous review with interviews and a decision in about a month; KYC and a signed grant agreement are required. Honest caveat: this is for mature teams only — early-stage teams should apply to Seed Grants instead — and Starknet uses Cairo, not Solidity. Verified live on starknet.io.",
-    "title": "New on the registry: Starknet Growth Grants — up to $1,000,000 in STRK for live products with traction",
+    "detail": "The Starknet Foundation's Growth Grants Program is open with rolling applications: up to $1,000,000 in non-dilutive STRK funding for later-stage teams with a live, reliable product and significant onchain traction on Starknet. Categories include Innovation, Ecosystem Integration, Content & Creator, \"The Next Billion\" (onboarding), Bitcoin Builder (Starknet\u2013Bitcoin cross-chain), and Other. Expect a rigorous review with interviews and a decision in about a month; KYC and a signed grant agreement are required. Honest caveat: this is for mature teams only \u2014 early-stage teams should apply to Seed Grants instead \u2014 and Starknet uses Cairo, not Solidity. Verified live on starknet.io.",
+    "title": "New on the registry: Starknet Growth Grants \u2014 up to $1,000,000 in STRK for live products with traction",
     "url": "https://www.starknet.io/grants/growth-grants/"
   },
   {
     "date": "2026-11-28",
-    "detail": "Prezenti runs Celo's direct grants program (Season 3, open Aug 12 – Dec 29, 2026): the Anchor pool funds products with real traction on Celo — stage-based grants from ~$25,000 (10K–100K daily transactions) to ~$50,000 (100K–500K daily transactions), case-by-case above that. The Frontier pool offers one-off grants of $15,000+ in USDm for AI and agent-economy infrastructure live on Celo mainnet. Grants are paid 20% on signing and 80% after verified milestones; KYC and a KarmaGAP profile are required. Honest caveat: the traction bar is high — Anchor needs 5,000+ daily transactions and Frontier needs a working Celo mainnet deployment. Apply via prezenti.xyz/grants (the /apply URL 404s). Verified live on prezenti.xyz and the official Anchor/Frontier forms.",
-    "title": "New on the registry: Prezenti Grants — Celo Season 3 open until Dec 29 ($25,000+ Anchor, $15,000+ Frontier)",
+    "detail": "Prezenti runs Celo's direct grants program (Season 3, open Aug 12 \u2013 Dec 29, 2026): the Anchor pool funds products with real traction on Celo \u2014 stage-based grants from ~$25,000 (10K\u2013100K daily transactions) to ~$50,000 (100K\u2013500K daily transactions), case-by-case above that. The Frontier pool offers one-off grants of $15,000+ in USDm for AI and agent-economy infrastructure live on Celo mainnet. Grants are paid 20% on signing and 80% after verified milestones; KYC and a KarmaGAP profile are required. Honest caveat: the traction bar is high \u2014 Anchor needs 5,000+ daily transactions and Frontier needs a working Celo mainnet deployment. Apply via prezenti.xyz/grants (the /apply URL 404s). Verified live on prezenti.xyz and the official Anchor/Frontier forms.",
+    "title": "New on the registry: Prezenti Grants \u2014 Celo Season 3 open until Dec 29 ($25,000+ Anchor, $15,000+ Frontier)",
     "url": "https://prezenti.xyz"
   },
   {
     "date": "2026-11-28",
-    "detail": "Inkworks (Ink's flagship builder program) has now published its funding amount: up to $30,000 in milestone-based, non-dilutive funding per team. Cohort 01 is still open with rolling applications (one-page form, no deck needed). 8 teams get 6 weeks of working sessions with the Ink team and mentors, a public launch plus a private VC demo day. The Ink Foundation takes no equity or tokens; follow-on investment may be available for select teams on separate terms. Verified on ink.works (INKWORKS ARSENAL — Capital).",
-    "title": "Inkworks now publishes its amount — up to $30,000 per team, Cohort 01 still open",
+    "detail": "Inkworks (Ink's flagship builder program) has now published its funding amount: up to $30,000 in milestone-based, non-dilutive funding per team. Cohort 01 is still open with rolling applications (one-page form, no deck needed). 8 teams get 6 weeks of working sessions with the Ink team and mentors, a public launch plus a private VC demo day. The Ink Foundation takes no equity or tokens; follow-on investment may be available for select teams on separate terms. Verified on ink.works (INKWORKS ARSENAL \u2014 Capital).",
+    "title": "Inkworks now publishes its amount \u2014 up to $30,000 per team, Cohort 01 still open",
     "url": "https://ink.works"
   },
   {
     "date": "2026-11-28",
-    "detail": "Giveth is running its Winter QF Round with a $50,000+ matching pool (initiated by Wintermute) for public goods. Nominations are open Nov 19 – Dec 22, 2026 (11:59pm ET). There is no application form: projects get in when a Givers NFT holder nominates them, so create a GIVbacks-eligible project on Giveth and rally your community to nominate you. Projects need wallet addresses on all supported networks (Ethereum, Gnosis, Optimism, Celo, Arbitrum, Polygon, Base); donations are matched by quadratic funding and every project in the round is GIVbacks eligible. Verified on giveth.io and Giveth's official Winter QF Round Guide.",
-    "title": "New on the registry: Giveth Winter QF Round — $50,000+ matching pool, nominations open until Dec 22",
+    "detail": "Giveth is running its Winter QF Round with a $50,000+ matching pool (initiated by Wintermute) for public goods. Nominations are open Nov 19 \u2013 Dec 22, 2026 (11:59pm ET). There is no application form: projects get in when a Givers NFT holder nominates them, so create a GIVbacks-eligible project on Giveth and rally your community to nominate you. Projects need wallet addresses on all supported networks (Ethereum, Gnosis, Optimism, Celo, Arbitrum, Polygon, Base); donations are matched by quadratic funding and every project in the round is GIVbacks eligible. Verified on giveth.io and Giveth's official Winter QF Round Guide.",
+    "title": "New on the registry: Giveth Winter QF Round \u2014 $50,000+ matching pool, nominations open until Dec 22",
     "url": "https://giveth.io"
   },
   {
     "date": "2026-11-28",
-    "detail": "Rocket Pool DAO's Grants Management Committee (GMC) funds grants, bounties and retrospective awards for work that makes it easier or more attractive to run a Rocket Pool node, mint rETH, or hold/use rETH — node-operator tooling, rETH minting, education and research. Round 43 is open now until Dec 7, 2026 (23:59 UTC), with awards announced Dec 27. Apply by posting the GMC template in the round's thread on the Rocket Pool governance forum. Honest caveat: very selective — Round 41 declined every application and nothing above $7,500 has been approved since May 2026. Paid in RPL or USDC. Verified on the official Rocket Pool governance forum.",
-    "title": "New on the registry: Rocket Pool GMC Grants — monthly Ethereum staking grants, Round 43 open until Dec 7",
+    "detail": "Rocket Pool DAO's Grants Management Committee (GMC) funds grants, bounties and retrospective awards for work that makes it easier or more attractive to run a Rocket Pool node, mint rETH, or hold/use rETH \u2014 node-operator tooling, rETH minting, education and research. Round 43 is open now until Dec 7, 2026 (23:59 UTC), with awards announced Dec 27. Apply by posting the GMC template in the round's thread on the Rocket Pool governance forum. Honest caveat: very selective \u2014 Round 41 declined every application and nothing above $7,500 has been approved since May 2026. Paid in RPL or USDC. Verified on the official Rocket Pool governance forum.",
+    "title": "New on the registry: Rocket Pool GMC Grants \u2014 monthly Ethereum staking grants, Round 43 open until Dec 7",
     "url": "https://dao.rocketpool.net/t/round-43-gmc-call-for-grant-applications-deadline-is-december-7/4154"
   },
   {
     "date": "2026-11-27",
-    "detail": "Lido DAO's LEGO (Lido Ecosystem Grants Organisation) is open with rolling applications for work that benefits Lido and the wider Ethereum, proof-of-stake and DeFi ecosystem — integrations, security assessments, protocol development, governance services, content and education. Four tiers: up to $1,000 (one member approves), $10,000 (two members), $100,000 (Council vote) and $100,000+ (DAO vote), paid in stablecoins. There is no application form: pitch a LEGO committee member on Telegram and the proposal is posted on the Lido research forum. Honest caveat: granting slowed sharply in 2026 (Q2 used under 1% of the quarterly budget), but proposals were still being posted as recently as Oct 27, 2026. Verified on lego.lido.fi.",
-    "title": "New on the registry: Lido LEGO — up to $100,000+ for Ethereum staking & DeFi work (pitch a member, no form)",
+    "detail": "Lido DAO's LEGO (Lido Ecosystem Grants Organisation) is open with rolling applications for work that benefits Lido and the wider Ethereum, proof-of-stake and DeFi ecosystem \u2014 integrations, security assessments, protocol development, governance services, content and education. Four tiers: up to $1,000 (one member approves), $10,000 (two members), $100,000 (Council vote) and $100,000+ (DAO vote), paid in stablecoins. There is no application form: pitch a LEGO committee member on Telegram and the proposal is posted on the Lido research forum. Honest caveat: granting slowed sharply in 2026 (Q2 used under 1% of the quarterly budget), but proposals were still being posted as recently as Oct 27, 2026. Verified on lego.lido.fi.",
+    "title": "New on the registry: Lido LEGO \u2014 up to $100,000+ for Ethereum staking & DeFi work (pitch a member, no form)",
     "url": "https://lego.lido.fi"
   },
   {
     "date": "2026-11-27",
-    "detail": "1inch DAO's Aqua Revenue Stream Incubator is open with rolling applications: up to $50,000 in USDC per team, milestone-based, for novel trading strategies on Aqua (1inch's shared-liquidity layer) and new swapVM instructions — dynamic-fee AMMs, oracle-based pricing, cross-chain strategies, RWA/LST strategies. $436,000 pool for 8–10 teams. Important caveat: teams share a percentage of the strategy's revenue with the DAO from the first dollar, and KYC/KYB is required — funding with strings attached, not a free grant. Aqua runs on Ethereum, Base and other chains. Verified on 1inch DAO's official governance forum.",
-    "title": "New on the registry: 1inch Aqua Revenue Stream Incubator — up to $50,000 for novel DeFi strategies (revenue share applies)",
+    "detail": "1inch DAO's Aqua Revenue Stream Incubator is open with rolling applications: up to $50,000 in USDC per team, milestone-based, for novel trading strategies on Aqua (1inch's shared-liquidity layer) and new swapVM instructions \u2014 dynamic-fee AMMs, oracle-based pricing, cross-chain strategies, RWA/LST strategies. $436,000 pool for 8\u201310 teams. Important caveat: teams share a percentage of the strategy's revenue with the DAO from the first dollar, and KYC/KYB is required \u2014 funding with strings attached, not a free grant. Aqua runs on Ethereum, Base and other chains. Verified on 1inch DAO's official governance forum.",
+    "title": "New on the registry: 1inch Aqua Revenue Stream Incubator \u2014 up to $50,000 for novel DeFi strategies (revenue share applies)",
     "url": "https://gov.1inch.network/t/1inch-dao-aqua-revenue-stream-incubator-build-a-funded-revenue-sharing-strategy-on-aqua/965"
   },
   {
     "date": "2026-11-27",
-    "detail": "TheDAO Security Fund's Round Two is open until Jan 31, 2027: a co-funding board for Ethereum security work — compilers, wallets, signing flows, formal verification, incident response, core protocol and L2 security. Propose an initiative at initiatives.thedao.fund/submit; backers pledge and ETHSecurity Badge holders allocate the fund's remaining budget. Note the model: nothing starts until an initiative is fully funded, and the fund does not pay for your own audits. Verified on thedao.fund and the official initiatives board.",
-    "title": "New on the registry: TheDAO Security Fund Round Two — Ethereum security co-funding, closes Jan 31, 2027",
+    "detail": "TheDAO Security Fund's Round Two is open until Jan 31, 2027: a co-funding board for Ethereum security work \u2014 compilers, wallets, signing flows, formal verification, incident response, core protocol and L2 security. Propose an initiative at initiatives.thedao.fund/submit; backers pledge and ETHSecurity Badge holders allocate the fund's remaining budget. Note the model: nothing starts until an initiative is fully funded, and the fund does not pay for your own audits. Verified on thedao.fund and the official initiatives board.",
+    "title": "New on the registry: TheDAO Security Fund Round Two \u2014 Ethereum security co-funding, closes Jan 31, 2027",
     "url": "https://thedao.fund"
   },
   {
     "date": "2026-11-27",
     "detail": "Ink replaced Forge with Inkworks as its flagship builder program: Cohort 01 is taking rolling applications (one-page form, no deck needed). 8 teams get 6 weeks of working sessions with the Ink team and mentors, milestone-based funding, and a public launch plus a private VC demo day. No grant amount published. Verified on ink.works.",
-    "title": "New on the registry: Inkworks — Ink's new flagship builder program, Cohort 01 open",
+    "title": "New on the registry: Inkworks \u2014 Ink's new flagship builder program, Cohort 01 open",
     "url": "https://ink.works"
   },
   {
     "date": "2026-11-27",
-    "detail": "Ink's Forge track has stopped accepting applications: its official docs page now directs teams to apply to Inkworks instead. Forge offered milestone-based grants up to 200,000 USDC for teams scaling real products on Ink; that route is closed and Inkworks is the replacement. Spark ($500–$20,000) is unaffected and still open.",
-    "title": "Ink Forge — no longer accepting applications",
+    "detail": "Ink's Forge track has stopped accepting applications: its official docs page now directs teams to apply to Inkworks instead. Forge offered milestone-based grants up to 200,000 USDC for teams scaling real products on Ink; that route is closed and Inkworks is the replacement. Spark ($500\u2013$20,000) is unaffected and still open.",
+    "title": "Ink Forge \u2014 no longer accepting applications",
     "url": "https://docs.inkonchain.com/ink-builder-program/forge-program"
   },
   {
     "date": "2026-11-27",
-    "detail": "Ink's Builder Program has a flagship track the registry was missing: Forge offers milestone-based grants up to 200,000 USDC for teams already scaling a real product on Ink (Kraken's L2), with live traction as the primary bar, plus hands-on ecosystem support and exposure through Ink's channels. It sits alongside Spark ($500–$20,000 for live projects getting started). Verified on Ink's official docs.",
-    "title": "New on the registry: Ink Forge — milestone grants up to $200,000 for teams scaling on Ink",
+    "detail": "Ink's Builder Program has a flagship track the registry was missing: Forge offers milestone-based grants up to 200,000 USDC for teams already scaling a real product on Ink (Kraken's L2), with live traction as the primary bar, plus hands-on ecosystem support and exposure through Ink's channels. It sits alongside Spark ($500\u2013$20,000 for live projects getting started). Verified on Ink's official docs.",
+    "title": "New on the registry: Ink Forge \u2014 milestone grants up to $200,000 for teams scaling on Ink",
     "url": "https://docs.inkonchain.com/ink-builder-program/overview"
   },
   {
     "date": "2026-11-26",
     "detail": "CoW DAO's grants program is open and taking applications: funding for SDKs, integrations, solver tooling and research that advance CoW Protocol on Ethereum mainnet. Apply by posting on the CoW forum using the grant template; the Grants Committee votes on Snapshot over three days. Paid by milestone under the 2026 mandate (CIP-82), with the grants treasury on Ethereum Mainnet.",
-    "title": "New on the registry: CoW DAO Grants — open, rolling, for CoW Protocol builders",
+    "title": "New on the registry: CoW DAO Grants \u2014 open, rolling, for CoW Protocol builders",
     "url": "https://docs.cow.fi/governance/grants/how-to-apply"
   },
   {
     "date": "2026-11-26",
-    "detail": "The Ethereum Foundation's Audit Subsidy Program is open and taking applications year-round: it covers up to 30% of a professional smart contract audit for teams building on Ethereum mainnet, from a $1M pool, booked through Areta Market (20+ audit firms). Any mainnet team can apply at any stage; CROPS-aligned projects get priority. Note: this is an audit subsidy applied to the audit cost, not a cash grant — and it is currently the only EF funding route accepting applications while ESP has no open Wishlist or RFP items.",
-    "title": "New on the registry: Ethereum Audit Subsidy Program — up to 30% of your audit covered",
+    "detail": "The Ethereum Foundation's Audit Subsidy Program is open and taking applications year-round: it covers up to 30% of a professional smart contract audit for teams building on Ethereum mainnet, from a $1M pool, booked through Areta Market (20+ audit firms). Any mainnet team can apply at any stage; CROPS-aligned projects get priority. Note: this is an audit subsidy applied to the audit cost, not a cash grant \u2014 and it is currently the only EF funding route accepting applications while ESP has no open Wishlist or RFP items.",
+    "title": "New on the registry: Ethereum Audit Subsidy Program \u2014 up to 30% of your audit covered",
     "url": ""
   },
   {
     "date": "2026-11-26",
     "detail": "Shutter DAO opened Round 2 of its Impact Pilot for retroactive grants on BNB Chain: completed, verifiable work that advances an encrypted-mempool deployment. Evidence deadline 2026-12-21; awards decided by DAO vote in January. Amount not published.",
-    "title": "New on the registry: Shutter DAO Impact Pilot Round 2 (BNB Chain) — deadline Dec 21",
+    "title": "New on the registry: Shutter DAO Impact Pilot Round 2 (BNB Chain) \u2014 deadline Dec 21",
     "url": "https://forum.bnbchain.org/t/shutter-dao-impact-pilot-round-2-retroactive-grants-for-completed-bnb-chain-contributions/5731"
   },
   {
     "date": "2026-11-26",
-    "detail": "Base backs independent creators already making content about Base — writers, streamers, podcasters, video creators and educators — with up to $4,000. Round 2 is closed and the application form is paused; Round 3 has not opened yet. GrantScope will flag it here the moment applications reopen.",
-    "title": "New on the registry: Base Creator Grants — up to $4,000",
+    "detail": "Base backs independent creators already making content about Base \u2014 writers, streamers, podcasters, video creators and educators \u2014 with up to $4,000. Round 2 is closed and the application form is paused; Round 3 has not opened yet. GrantScope will flag it here the moment applications reopen.",
+    "title": "New on the registry: Base Creator Grants \u2014 up to $4,000",
     "url": "https://docs.base.org/get-started/creators"
   },
   {
     "date": "2026-11-26",
     "detail": "The GrantScope registry and wallet tracker are live, with 10 grant programs curated and dated across Base, Ethereum and BNB Chain (plus a few neighbouring ecosystems). GrantScope Pro is on its way: members will get every grant update by email the moment it lands. Statuses below were last verified 2026-11-22.",
-    "title": "GrantScope is live — tracking 10 grant programs across Base, Ethereum & BNB Chain",
+    "title": "GrantScope is live \u2014 tracking 10 grant programs across Base, Ethereum & BNB Chain",
     "url": ""
   },
   {
     "date": "2026-11-26",
     "detail": "Small grants for builders shipping products that are live on Base only, with retroactive and proactive builder rewards for early-stage projects. Season 2 opened 2026-10-27; your project must be live on Base to qualify.",
-    "title": "Base Builder Grants — open, up to $5,000",
+    "title": "Base Builder Grants \u2014 open, up to $5,000",
     "url": ""
   },
   {
     "date": "2026-11-26",
     "detail": "Rolling applications for open-source projects building on or benefiting the BNB Chain ecosystem. Two-round review: a relevance and technical check, then a plan presentation where milestones and the grant amount are agreed. Winners are announced every two months.",
-    "title": "BNB Chain Builder Grants — open, up to $200,000",
+    "title": "BNB Chain Builder Grants \u2014 open, up to $200,000",
     "url": "https://www.bnbchain.org/en/grants"
   },
   {
     "date": "2026-11-26",
-    "detail": "Connects BNB Chain builders to tools and services from ecosystem providers — cloud services, security audits, marketing, wallets and launchpads — as discounts, credits and in-kind support. Applicants choose which provider offerings to claim.",
-    "title": "BNB Chain Kickstart — open, rolling applications",
+    "detail": "Connects BNB Chain builders to tools and services from ecosystem providers \u2014 cloud services, security audits, marketing, wallets and launchpads \u2014 as discounts, credits and in-kind support. Applicants choose which provider offerings to claim.",
+    "title": "BNB Chain Kickstart \u2014 open, rolling applications",
     "url": ""
   },
   {
     "date": "2026-11-26",
     "detail": "Grants from the Uniswap Foundation for developers and projects building on Unichain (Uniswap's L2). Rolling applications.",
-    "title": "Unichain Grants — open, up to $7,500",
+    "title": "Unichain Grants \u2014 open, up to $7,500",
     "url": "https://www.uniswapfoundation.org/grants"
   },
   {
     "date": "2026-11-26",
     "detail": "Spark grants from the Ink Foundation for builders launching apps and infrastructure on Ink (Kraken's L2). Rolling applications.",
-    "title": "Ink Spark — open, $500 – $20,000",
+    "title": "Ink Spark \u2014 open, $500 \u2013 $20,000",
     "url": ""
   },
   {
     "date": "2026-11-26",
     "detail": "Milestone-based grants for open-source public goods and infrastructure on Solana, reviewed continuously. Tracked here for completeness alongside the Base, Ethereum and BNB Chain programs.",
-    "title": "Solana Foundation Grants — open, rolling applications",
+    "title": "Solana Foundation Grants \u2014 open, rolling applications",
     "url": "https://solana.org/grants"
   },
   {
     "date": "2026-11-26",
     "detail": "No grants round has run since October 2025; the program is between rounds. GrantScope will flag it here the moment a new round is announced.",
-    "title": "Gitcoin Grants — between rounds",
+    "title": "Gitcoin Grants \u2014 between rounds",
     "url": "https://www.gitcoin.co"
   },
   {
     "date": "2026-11-26",
     "detail": "As of 2026-11-22 the Ecosystem Support Program lists no open wishlist or RFP items, so applications are effectively paused. Direct inquiries remain the only route until new items appear.",
-    "title": "Ethereum Foundation ESP — applications effectively paused",
+    "title": "Ethereum Foundation ESP \u2014 applications effectively paused",
     "url": "https://esp.ethereum.foundation"
   },
   {
     "date": "2026-11-26",
     "detail": "Retroactive rewards for public goods on Optimism and the Superchain are paused since January 2026 for at least 12 months, with no restart date announced.",
-    "title": "Optimism Retro Funding — paused",
+    "title": "Optimism Retro Funding \u2014 paused",
     "url": ""
   },
   {
     "date": "2026-11-26",
     "detail": "Small, fast Instagrants (up to $10,000 in USDG) for Solana builders. All regional listings have shown Applications Paused since about April/May 2026, with no restart date.",
-    "title": "Superteam Instagrants — applications paused",
+    "title": "Superteam Instagrants \u2014 applications paused",
     "url": "https://earn.superteam.fun"
   }
 ]
