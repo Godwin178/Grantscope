@@ -16,11 +16,11 @@
     "funder": "Base / Coinbase",
     "funds": "Grant support for independent creators already making content about Base — writers, streamers, podcasters, video creators and educators.",
     "id": "base-creator-grants",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "link": "https://docs.base.org/get-started/creators",
     "maxAmount": "Up to $4,000",
     "name": "Base Creator Grants",
-    "notes": "Round 3 opened on 2026-12-02 — the application form linked from Base's docs went live and accepting responses (a GrantScope creator application was submitted the same day and confirmed recorded), and the form is still live and accepting responses as of 2026-12-02 ~16:23 EST, verified on the rendered form. Note: the form's page data still contains the old Round 2 paused text, which makes plain-text checks wrongly report it as paused — judge it only by the rendered questions. Round 2 closed. Apply via the form on the official docs page.",
+    "notes": "Round 3 opened on 2026-12-02 — the application form linked from Base's docs went live and accepting responses (a GrantScope creator application was submitted the same day and confirmed recorded), and the form is still live and accepting responses as of 2026-12-03 ~10:31 EST, verified on the rendered form. Note: the form's page data still contains the old Round 2 paused text, which makes plain-text checks wrongly report it as paused — judge it only by the rendered questions. Round 2 closed. Apply via the form on the official docs page.",
     "status": "open"
   },
   {
@@ -501,6 +501,18 @@
     "maxAmount": "$335,000 in prizes and grants",
     "name": "Arbitrum Open House - Sao Paulo 2027",
     "notes": "Added to the registry 2026-12-03. Announced 2026-11-25 on the official Arbitrum Foundation blog; applications now open. Online Buildathon Feb 8-28, 2027 (Open Category $55K USDG, Promising Products $15K, milestone grants $30K USDG); in-person Founder House in Sao Paulo about a month later with $235K in prizes and grants. For early-stage teams with an idea, prototype or live product building on Arbitrum One or Robinhood Chain - focus areas include tokenization, AI and agentic finance, DeFi primitives, payments, privacy and consumer products. Caveat: a competition/buildathon, not a grant - prizes are judged and milestone grants are awarded case-by-case; the Founder House is in-person in Sao Paulo, Brazil. Verified live on the official Arbitrum Foundation blog.",
+    "status": "open"
+  },
+  {
+    "chain": "X Layer",
+    "funder": "X Layer (OKX) with TapeOut",
+    "funds": "100,000 USDT prize pool across 11 winners for building practical on-chain applications powered by the TapeOut protocol on X Layer (OKX's Ethereum L2) — apps, games, online services, developer tools, circuit design and mechanism projects. Prizes are paid in stages against agreed development milestones, plus PR support and collaboration opportunities for winners. Prizes, not a grant — judged by the X Layer and TapeOut teams.",
+    "id": "x-layer-tapeout-accelerate",
+    "lastVerified": "2026-12-03",
+    "link": "https://web3.okx.com/xlayer/build-x-series",
+    "maxAmount": "100,000 USDT prize pool (up to 20,000 USDT per winner)",
+    "name": "X Layer TapeOut Accelerate",
+    "notes": "Added to the registry 2026-12-03. Build-X round running Oct 16 – Dec 7, 2026; submit via the form on the official OKX page before Dec 7, 2026 23:59 UTC (provisional deadline — the official event page confirms the final date). Projects must use TapeOut circuits, contracts or onchain data on X Layer, or run on X Layer DeWEB; existing projects need substantial new development during the event. Online event; shortlisted teams attend an offline Demo Day. 18+, identity checks for winners. Caveat: a competition/hackathon, not a grant — prizes are judged, paid in stages against agreed milestones, and only work completed during the event is judged; TapeOut-specific, so a general product needs a TapeOut integration. Verified live on the official OKX Web3 event page.",
     "status": "open"
   }
 ]
