@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-03",
+    "detail": "Base Creator Grants Round 3 has closed again. The application form linked from Base's official docs was live and accepting responses through today ~15:02 EST, but two independent checks of the fully rendered form at ~15:20–15:22 EST (plus a reload) show it now redirects to a closed form showing only 'We've currently paused taking applications for the Creator Grant program Round 2. Please look out on X to know when Round 3 will be opened.' No application questions and no Submit button remain. This is the second time the form has flipped in two days — it opened 2026-12-02, paused, reopened, and has now paused again — so GrantScope will keep checking the rendered form and flag it the moment it reopens. The GrantScope creator application submitted 2026-12-02 was confirmed recorded and is unaffected. Honest caveat: grants are awarded at Base's sole discretion, winners pass identity verification and tax checks, and a grant agreement applies.",
+    "title": "Base Creator Grants Round 3 closed again — form paused, verified on the rendered form",
+    "url": "https://docs.base.org/get-started/creators"
+  },
+  {
+    "date": "2026-12-03",
     "detail": "DIA runs a multi-chain Oracle Grants initiative covering oracle deployment and maintenance costs for up to 12 months — Market price feeds, Real World Asset feeds, fundamental valuation feeds and verifiable randomness — for oracle-dependent dApps on a participating chain. Apply by posting a request in the Oracle Grant Requests (OGR) section of the DIA Forum; a Snapshot community vote then decides, with approval needing more than 50% YES votes and a minimum of 10,000 DIA voting power, and tokens are sent to the team's wallet to cover oracle costs on approval. Open to DeFi, stablecoin, RWA, gaming and infrastructure projects with a product live on testnet or mainnet; new DIA integrations are welcome. Honest caveat: this is an oracle-infrastructure subsidy, not cash for development — and availability depends on the chain participating (each partner chain has its own DIA staking vault); Arbitrum and Linea are the in-scope Ethereum L2 partner chains shown on the official page, while Base, Ethereum mainnet and BNB Chain are not listed as partner chains. Verified live on the official DIA Oracle Grants page.",
     "title": "New on the registry: DIA Oracle Grants — oracle costs covered for up to 12 months",
     "url": "https://www.diadata.org/blockchain-oracle-grant/"
