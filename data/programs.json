@@ -526,5 +526,17 @@
     "name": "DIA Oracle Grants",
     "notes": "Added to the registry 2026-12-03. Multi-chain initiative launched June 2025, live on the official DIA page with an open application route: post a request in the Oracle Grant Requests (OGR) section of the DIA Forum, then a Snapshot community vote decides — approval needs more than 50% YES votes and a minimum of 10,000 DIA voting power — and on approval tokens are sent to the team's wallet to cover oracle costs. Open to DeFi, stablecoin, RWA, gaming and infrastructure projects with a product live on testnet or mainnet; new DIA integrations welcome. Caveat: oracle-only, not development funding — and availability depends on the chain participating (each partner chain has its own DIA staking vault funding it); Arbitrum and Linea are the in-scope Ethereum L2 partner chains shown on the official page, while Base, Ethereum mainnet and BNB Chain are not listed as partner chains. Verified live on diadata.org/blockchain-oracle-grant/.",
     "status": "open"
+  },
+  {
+    "chain": "Ethereum",
+    "funder": "Tether",
+    "funds": "Milestone-based grants and bounties for developers, researchers, educators and creators building on Tether's open technology stack — QVAC local-first AI, WDK self-custodial wallet kit, MDK mining infrastructure and Pears peer-to-peer networking — plus documentation, apps, research and tooling. Paid in USDT or Bitcoin (sats) for completed work.",
+    "id": "tether-developer-grants",
+    "lastVerified": "2026-12-03",
+    "link": "https://tether.dev",
+    "maxAmount": "Roughly $1,500 – $4,000 per task (bounties up to $5,000)",
+    "name": "Tether Developer Grants & Bounties",
+    "notes": "Added to the registry 2026-12-03. Launched May 11, 2026, with no cap on total payouts; rolling applications — pick a listed task or bounty, or propose your own idea via the application form on tether.dev/grants/apply-for-a-grant/. Individual payouts roughly $1,500–$4,000 at launch for completed work (one live bounty shown on the homepage pays 5,000 USDT); paid in USDT or Bitcoin. Four areas: code libraries for QVAC, MOS, WDK and Pears; documentation and onboarding; new applications on the stack; research into decentralization, edge AI, P2P and cryptography. Caveat: task-based and protocol-specific — funding is tied to defined deliverables on Tether's own open stack, not general product development; KYC/AML and sanctions screening apply, and Tether decides at its sole discretion. Verified live on the official tether.dev homepage (Grants & Bounties section with a live apply route) and the official tether.io launch announcement.",
+    "status": "open"
   }
 ]

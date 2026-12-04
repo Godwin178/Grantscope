@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-03",
+    "detail": "Tether runs a Developer Grants & Bounties program for developers, researchers, educators and creators building on its open technology stack — QVAC local-first AI, WDK self-custodial wallet kit, MDK mining infrastructure and Pears peer-to-peer networking — plus documentation, apps, research and tooling. Launched May 11, 2026, with no cap on total payouts; rolling applications — pick a listed task or bounty, or propose your own idea via the application form. Individual payouts roughly $1,500–$4,000 for completed work (one live bounty pays 5,000 USDT), paid in USDT or Bitcoin. Honest caveat: funding is task-based and tied to defined deliverables on Tether's own stack, not general product development, and KYC/AML and sanctions screening apply. Verified live on the official tether.dev homepage (Grants & Bounties section with a live apply route) and the official tether.io launch announcement.",
+    "title": "New on the registry: Tether Developer Grants & Bounties — build on Tether's open stack, paid in USDT or Bitcoin",
+    "url": "https://tether.dev"
+  },
+  {
+    "date": "2026-12-03",
     "detail": "Base Creator Grants Round 3 has closed again. The application form linked from Base's official docs was live and accepting responses through today ~15:02 EST, but two independent checks of the fully rendered form at ~15:20–15:22 EST (plus a reload) show it now redirects to a closed form showing only 'We've currently paused taking applications for the Creator Grant program Round 2. Please look out on X to know when Round 3 will be opened.' No application questions and no Submit button remain. This is the second time the form has flipped in two days — it opened 2026-12-02, paused, reopened, and has now paused again — so GrantScope will keep checking the rendered form and flag it the moment it reopens. The GrantScope creator application submitted 2026-12-02 was confirmed recorded and is unaffected. Honest caveat: grants are awarded at Base's sole discretion, winners pass identity verification and tax checks, and a grant agreement applies.",
     "title": "Base Creator Grants Round 3 closed again — form paused, verified on the rendered form",
     "url": "https://docs.base.org/get-started/creators"
