@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-04",
+    "detail": "The Uniswap Foundation Security Fund (UFSF) runs monthly cohorts, and the current cohort deadline is now verified on the official application form: applications close on the 7th of each month at 23:59 UTC, so the December cohort closes Dec 7, 2026 23:59 UTC. The fund subsidises up to 100% of a professional smart contract audit for teams building in the Uniswap ecosystem — Uniswap v4 hooks, Unichain deployments and broader Uniswap ecosystem projects — via Areta's curated marketplace of vetted audit firms. The form stays open year-round and a missed deadline rolls into the next month's cohort. Honest caveat: audit subsidy, not a cash grant — the support is the audit itself. Verified live on the official Areta application form (areta.fillout.com/ufsf-projects) and the official Uniswap Developers funding page.",
+    "title": "Uniswap Foundation Security Fund: current cohort closes Dec 7, 2026",
+    "url": "https://developers.uniswap.org/docs/ecosystem/builder-support/get-funded"
+  },
+  {
     "date": "2026-12-03",
     "detail": "Tether runs a Developer Grants & Bounties program for developers, researchers, educators and creators building on its open technology stack — QVAC local-first AI, WDK self-custodial wallet kit, MDK mining infrastructure and Pears peer-to-peer networking — plus documentation, apps, research and tooling. Launched May 11, 2026, with no cap on total payouts; rolling applications — pick a listed task or bounty, or propose your own idea via the application form. Individual payouts roughly $1,500–$4,000 for completed work (one live bounty pays 5,000 USDT), paid in USDT or Bitcoin. Honest caveat: funding is task-based and tied to defined deliverables on Tether's own stack, not general product development, and KYC/AML and sanctions screening apply. Verified live on the official tether.dev homepage (Grants & Bounties section with a live apply route) and the official tether.io launch announcement.",
     "title": "New on the registry: Tether Developer Grants & Bounties — build on Tether's open stack, paid in USDT or Bitcoin",
