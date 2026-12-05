@@ -192,6 +192,18 @@
     "status": "open"
   },
   {
+    "chain": "Starknet",
+    "funder": "Starknet Foundation",
+    "funds": "Gas rebates covering user fees for up to a full year — up to $1M in user fees covered through a monthly USD allocation matching the fees spent by your users. Not a cash grant — the support is fee coverage, paid monthly based on your app’s activity.",
+    "id": "starknet-propulsion-program",
+    "lastVerified": "2026-12-04",
+    "link": "https://propulsion.starknet.org/",
+    "maxAmount": "Up to $1,000,000 in user fees covered",
+    "name": "Starknet Propulsion Program",
+    "notes": "Added to the registry 2026-12-04. Propulsion Program V2 is live: open to all fee-generating apps on Starknet, grants developers gas rebates based on the activity their apps generate. Eligible if your project is live on Starknet Testnet and plans to launch on Mainnet within 3 months. Applications are reviewed at the start of each month; no deadline published. Apply via the Airtable form linked from the official program page. Caveat: fee coverage only, not cash for development — rebates are paid monthly in USD matching the fees your users spent, up to $1M total; only fee-generating apps qualify. Verified live on the official Starknet Foundation Propulsion page (propulsion.starknet.org), including the rendered Apply link.",
+    "status": "open"
+  },
+  {
     "chain": "Unichain",
     "funder": "Uniswap Foundation",
     "funds": "Grants for developers and projects building on Unichain (Uniswap's L2).",

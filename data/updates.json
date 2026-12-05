@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-04",
+    "detail": "The Starknet Foundation’s Propulsion Program V2 is live: it covers user fees for a full year for fee-generating apps on Starknet, with gas rebates paid monthly in USD matching the fees your users spend — up to $1,000,000 in total. Eligible if your project is live on Starknet Testnet and plans to launch on Mainnet within 3 months; applications are reviewed at the start of each month and there is no published deadline. Apply via the Airtable form linked from the official program page. Honest caveat: this is fee coverage, not cash for development — rebates track your app’s actual user-fee activity, and only fee-generating apps qualify. Verified live on the official Starknet Foundation Propulsion page (propulsion.starknet.org), including the rendered Apply link.",
+    "title": "New on the registry: Starknet Propulsion Program — up to $1M in user fees covered",
+    "url": "https://propulsion.starknet.org/"
+  },
+  {
+    "date": "2026-12-04",
     "detail": "The Uniswap Foundation Security Fund (UFSF) runs monthly cohorts, and the current cohort deadline is now verified on the official application form: applications close on the 7th of each month at 23:59 UTC, so the December cohort closes Dec 7, 2026 23:59 UTC. The fund subsidises up to 100% of a professional smart contract audit for teams building in the Uniswap ecosystem — Uniswap v4 hooks, Unichain deployments and broader Uniswap ecosystem projects — via Areta's curated marketplace of vetted audit firms. The form stays open year-round and a missed deadline rolls into the next month's cohort. Honest caveat: audit subsidy, not a cash grant — the support is the audit itself. Verified live on the official Areta application form (areta.fillout.com/ufsf-projects) and the official Uniswap Developers funding page.",
     "title": "Uniswap Foundation Security Fund: current cohort closes Dec 7, 2026",
     "url": "https://developers.uniswap.org/docs/ecosystem/builder-support/get-funded"
