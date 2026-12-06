@@ -562,5 +562,17 @@
     "name": "Tether Developer Grants & Bounties",
     "notes": "Added to the registry 2026-12-03. Launched May 11, 2026, with no cap on total payouts; rolling applications — pick a listed task or bounty, or propose your own idea via the application form on tether.dev/grants/apply-for-a-grant/. Individual payouts roughly $1,500–$4,000 at launch for completed work (one live bounty shown on the homepage pays 5,000 USDT); paid in USDT or Bitcoin. Four areas: code libraries for QVAC, MOS, WDK and Pears; documentation and onboarding; new applications on the stack; research into decentralization, edge AI, P2P and cryptography. Caveat: task-based and protocol-specific — funding is tied to defined deliverables on Tether's own open stack, not general product development; KYC/AML and sanctions screening apply, and Tether decides at its sole discretion. Verified live on the official tether.dev homepage (Grants & Bounties section with a live apply route) and the official tether.io launch announcement.",
     "status": "open"
+  },
+  {
+    "chain": "Arbitrum",
+    "funder": "Livepeer",
+    "funds": "Funding from the protocol-owned Livepeer community treasury (a share of LPT inflation) for work that strengthens the Livepeer video and real-time AI network on Arbitrum One — protocol R&D, network engineering, ecosystem growth, tooling and infrastructure. Paid in LPT against a public, itemised budget. The Livepeer Foundation also runs smaller tracks (bounties $500–$2,000, retroactive grants up to $10,000, direct grants up to $20,000, RFPs $5,000–$30,000) for Livepeer-ecosystem work.",
+    "id": "livepeer-community-treasury",
+    "lastVerified": "2026-12-06",
+    "link": "https://docs.livepeer.org/network/guides/submit-a-treasury-proposal",
+    "maxAmount": "Varies by proposal (no published cap)",
+    "name": "Livepeer Community Treasury",
+    "notes": "Added to the registry 2026-12-06. Rolling applications with no deadline: workshop the proposal on the Livepeer forum, then submit on-chain to the LivepeerGovernor contract on Arbitrum One with a 100 LPT deposit (returned if the proposal passes); bonded LPT holders vote for about nine days with a 33% quorum and a majority of votes cast. Typical decision about 6 weeks. Caveat: protocol-specific — funding is for work on the Livepeer video/AI network, not general products — and most funding goes to Special-Purpose Entities and teams with a defined scope and a track record; proposals without a line-item budget rarely pass, and the process is public and slow. Verified live on the official Livepeer docs (submit-a-treasury-proposal guide) and the official Livepeer Foundation page (livepeer.org/foundation).",
+    "status": "open"
   }
 ]

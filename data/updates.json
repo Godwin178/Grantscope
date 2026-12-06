@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-06",
+    "detail": "The Livepeer Community Treasury is open and rolling: anyone can request funding from the protocol-owned treasury (a share of LPT inflation) for work that strengthens the Livepeer video and real-time AI network on Arbitrum One — protocol R&D, network engineering, ecosystem growth, tooling and infrastructure. Apply by workshopping a proposal with an itemised budget on the Livepeer forum, then submitting it on-chain to the LivepeerGovernor contract with a 100 LPT deposit (returned if it passes); bonded LPT holders vote for about nine days with a 33% quorum. No deadline and no published cap; typical decision about 6 weeks. The Livepeer Foundation also runs smaller tracks — bounties $500–$2,000, retroactive grants up to $10,000, direct grants up to $20,000 and RFPs $5,000–$30,000. Honest caveat: protocol-specific — funding is for Livepeer-network work, not general products — and most funding goes to Special-Purpose Entities and teams with a defined scope and track record; proposals without a line-item budget rarely pass, and the process is public and slow. Verified live on the official Livepeer docs and Foundation page.",
+    "title": "New on the registry: Livepeer Community Treasury — on-chain funding for video/AI builders",
+    "url": "https://docs.livepeer.org/network/guides/submit-a-treasury-proposal"
+  },
+  {
+    "date": "2026-12-06",
     "detail": "Guardian is allocating $1,000,000 in security audit grants: selected teams get a full Guardian smart contract audit — automated review, fuzzing and exhaustive invariant testing with two competing audit teams, plus professional auditor oversight. Rolling applications via the form on the official Guardian grants page (about five minutes, ending with a time for a grant review call); grantees are chosen in batches, prioritising teams where grant-backed work reduces real launch or TVL risk. For teams preparing launches, upgrades, integrations or TVL-bearing deployments; chain-agnostic and DeFi-focused, so contracts on Ethereum, Base or BNB Chain qualify, and past winners include Alchemix, Manifest, Templar and predict.fun. Honest caveat: not a cash grant — the grant is audit coverage, awarded selectively to high-caliber teams; no per-project cap is published. Verified live on the official Guardian grants page (guardian.security/grants).",
     "title": "New on the registry: Guardian Security Fund — $1M in audit grant coverage",
     "url": "https://guardian.security/grants/"
