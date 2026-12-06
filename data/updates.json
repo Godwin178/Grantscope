@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-06",
+    "detail": "Guardian is allocating $1,000,000 in security audit grants: selected teams get a full Guardian smart contract audit — automated review, fuzzing and exhaustive invariant testing with two competing audit teams, plus professional auditor oversight. Rolling applications via the form on the official Guardian grants page (about five minutes, ending with a time for a grant review call); grantees are chosen in batches, prioritising teams where grant-backed work reduces real launch or TVL risk. For teams preparing launches, upgrades, integrations or TVL-bearing deployments; chain-agnostic and DeFi-focused, so contracts on Ethereum, Base or BNB Chain qualify, and past winners include Alchemix, Manifest, Templar and predict.fun. Honest caveat: not a cash grant — the grant is audit coverage, awarded selectively to high-caliber teams; no per-project cap is published. Verified live on the official Guardian grants page (guardian.security/grants).",
+    "title": "New on the registry: Guardian Security Fund — $1M in audit grant coverage",
+    "url": "https://guardian.security/grants/"
+  },
+  {
     "date": "2026-12-04",
     "detail": "The Starknet Foundation’s Propulsion Program V2 is live: it covers user fees for a full year for fee-generating apps on Starknet, with gas rebates paid monthly in USD matching the fees your users spend — up to $1,000,000 in total. Eligible if your project is live on Starknet Testnet and plans to launch on Mainnet within 3 months; applications are reviewed at the start of each month and there is no published deadline. Apply via the Airtable form linked from the official program page. Honest caveat: this is fee coverage, not cash for development — rebates track your app’s actual user-fee activity, and only fee-generating apps qualify. Verified live on the official Starknet Foundation Propulsion page (propulsion.starknet.org), including the rendered Apply link.",
     "title": "New on the registry: Starknet Propulsion Program — up to $1M in user fees covered",

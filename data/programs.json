@@ -97,6 +97,18 @@
   },
   {
     "chain": "Ethereum",
+    "funder": "Guardian",
+    "funds": "Audit grant coverage from a $1,000,000 security fund: a full Guardian smart contract audit — automated review, fuzzing and exhaustive invariant testing with two competing audit teams, plus professional auditor oversight — for selected teams preparing launches, upgrades, integrations or TVL-bearing deployments. Not a cash grant — the support is the audit itself.",
+    "id": "guardian-security-fund",
+    "lastVerified": "2026-12-06",
+    "link": "https://guardian.security/grants/",
+    "maxAmount": "$1,000,000 fund (per-project amount not published)",
+    "name": "Guardian Security Fund",
+    "notes": "Added to the registry 2026-12-06. $1M in security audit grants from Guardian (DeFi security firm; 370+ critical vulnerabilities prevented, $45B assessed across 30+ blockchain networks). Rolling applications via the form on guardian.security/grants — share protocol, timeline and codebase details; the application ends with a time for a grant review call. Selected teams receive a full Guardian audit with two competing teams and an exhaustive invariant suite. Chain-agnostic and DeFi-focused, so contracts on Ethereum, Base or BNB Chain qualify; past winners include Alchemix, Manifest, Templar and predict.fun (BNB Chain). Caveat: not a cash grant — the grant is audit coverage, awarded selectively to high-caliber teams where it reduces launch or TVL risk; no per-project cap published. Verified live on the official Guardian grants page.",
+    "status": "open"
+  },
+  {
+    "chain": "Ethereum",
     "funder": "CoW DAO",
     "funds": "Grants for SDKs, integrations, solver tooling and research that advance CoW Protocol — intent-based trading and batch auctions on Ethereum mainnet. Apply by posting on the CoW forum; the Grants Committee votes on Snapshot over three days.",
     "id": "cow-dao-grants",
