@@ -532,11 +532,11 @@
     "funder": "X Layer (OKX) with TapeOut",
     "funds": "100,000 USDT prize pool across 11 winners for building practical on-chain applications powered by the TapeOut protocol on X Layer (OKX's Ethereum L2) — apps, games, online services, developer tools, circuit design and mechanism projects. Prizes are paid in stages against agreed development milestones, plus PR support and collaboration opportunities for winners. Prizes, not a grant — judged by the X Layer and TapeOut teams.",
     "id": "x-layer-tapeout-accelerate",
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-08",
     "link": "https://web3.okx.com/xlayer/build-x-series",
     "maxAmount": "100,000 USDT prize pool (up to 20,000 USDT per winner)",
     "name": "X Layer TapeOut Accelerate",
-    "notes": "Added to the registry 2026-12-03. Build-X round ran Oct 16 – Dec 7, 2026; submissions CLOSED Dec 7, 2026 23:59 UTC per the official OKX event page (the deadline was provisional — the live page could not be re-checked on Dec 8 because OKX needed a browser approval that was still pending, so if an extension was announced it will be corrected on the next check). Projects must use TapeOut circuits, contracts or onchain data on X Layer, or run on X Layer DeWEB; existing projects need substantial new development during the event. Online event; shortlisted teams attend an offline Demo Day. 18+, identity checks for winners. Caveat: a competition/hackathon, not a grant — prizes are judged, paid in stages against agreed milestones, and only work completed during the event is judged; TapeOut-specific, so a general product needs a TapeOut integration. Verified live on the official OKX Web3 event page.",
+    "notes": "Added to the registry 2026-12-03. Build-X round ran Oct 16 – Dec 7, 2026; submissions CLOSED Dec 7, 2026 23:59 UTC per the official OKX event page — re-checked 2026-12-08 and the page still lists the Dec 7 deadline with no extension announced, so the closure stands (the deadline was provisional, with changes to be announced on the event page; none has been). Projects must use TapeOut circuits, contracts or onchain data on X Layer, or run on X Layer DeWEB; existing projects need substantial new development during the event. Online event; shortlisted teams attend an offline Demo Day. 18+, identity checks for winners. Caveat: a competition/hackathon, not a grant — prizes are judged, paid in stages against agreed milestones, and only work completed during the event is judged; TapeOut-specific, so a general product needs a TapeOut integration. Verified live on the official OKX Web3 event page.",
     "status": "closed"
   },
   {
