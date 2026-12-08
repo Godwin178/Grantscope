@@ -160,11 +160,11 @@
     "funder": "Rocket Pool DAO",
     "funds": "Grants, bounties and retrospective awards for work that makes it easier or more attractive to become a Rocket Pool node operator, operate a node, mint rETH, or hold/use rETH — node-operator tooling, rETH minting, education and research. Apply by posting the GMC template in the round's thread on the Rocket Pool governance forum.",
     "id": "rocket-pool-gmc",
-    "lastVerified": "2026-12-07",
-    "link": "https://dao.rocketpool.net/t/round-43-gmc-call-for-grant-applications-deadline-is-december-7/4154",
+    "lastVerified": "2026-12-08",
+    "link": "https://dao.rocketpool.net/t/round-44-gmc-call-for-grant-applications-deadline-is-january-7/4216",
     "maxAmount": "Varies by proposal",
     "name": "Rocket Pool GMC Grants",
-    "notes": "Added to the registry 2026-11-28. Monthly rounds run by the 7-member Grants Management Committee, funded by 25% of the Protocol DAO's share of RPL inflation. Round 43 CLOSED Dec 7, 2026 (23:59 UTC); awards announced Dec 27, 2026. Applications posted after the deadline carry over to the next award period per the official thread; the Round 44 call thread had not been posted as of Dec 8, 2026. Paid in RPL or USDC; microgrants typically 10/50/100 RPL. Caveat: very selective — Round 41 declined every application, Round 40 approved 1 of 10, and nothing above $7,500 has been approved since May 2026 (recent approvals $680–$7,500). Round 43 priority is rETH minting. Verified on the official Rocket Pool governance forum (thread crawled Dec 7, 23:40 UTC).",
+    "notes": "Added to the registry 2026-11-28. Monthly rounds run by the 7-member Grants Management Committee, funded by 25% of the Protocol DAO's share of RPL inflation. Round 44 is OPEN: the call thread was posted Dec 8, 2026; application period Dec 7, 2026 - Jan 7, 2027, deadline Jan 7, 2027 (23:59 UTC). Scoring deadline Jan 26, 2027; final voting Jan 27-29, 2027; awards announced Jan 31, 2027. Round 43 closed Dec 7, 2026; its awards are announced Dec 27, 2026. Separate Round 44 call threads also exist for bounty applications and retrospective awards, same Jan 7, 2027 deadline. Paid in RPL or USDC; microgrants typically 10/50/100 RPL. Caveat: very selective - Round 41 declined every application, Round 40 approved 1 of 10, and nothing above $7,500 has been approved since May 2026 (recent approvals $680-$7,500). Round 43 priority is rETH minting. Verified on the official Rocket Pool governance forum (Round 44 thread, Dec 8, 2026).",
     "status": "open"
   },
   {

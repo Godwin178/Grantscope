@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-08",
+    "title": "Rocket Pool GMC Round 44 is open - applications due Jan 7, 2027",
+    "detail": "Rocket Pool's Grants Management Committee has posted the Round 44 call thread (Dec 8, 2026): applications are open now through Jan 7, 2027 at 23:59 UTC. Scoring closes Jan 26, 2027, final voting runs Jan 27-29, and awards are announced Jan 31, 2027. Round 43 closed Dec 7, 2026 with awards announced Dec 27. Separate Round 44 threads cover bounty applications and retrospective awards on the same deadline. Grants, bounties and retrospective awards fund work that helps node operators, rETH minting and rETH holders - paid in RPL or USDC, typically 10/50/100 RPL microgrants. Note: the GMC is very selective - Round 41 declined every application and nothing above $7,500 has been approved since May 2026. Still open: Base Stocks Maxxing closes Dec 12, Prezenti Season 3 closes Dec 29, and the Uniswap Foundation Security Fund January cohort closes Jan 7, 2027.",
+    "url": "https://dao.rocketpool.net/t/round-44-gmc-call-for-grant-applications-deadline-is-january-7/4216"
+  },
+  {
+    "date": "2026-12-08",
     "detail": "The Arbitrum Mentorship Program Cohort 2 application window has closed: the official application form (tally.so/r/Xx6xqO) now returns 'This form is now closed — the form can't receive new submissions at this moment', verified 2026-12-08 08:50 UTC. This reverses the Dec 1–Dec 16 window the form itself showed on Dec 7 (verified live on the rendered form Dec 7, still accepting responses past the original Dec 6 close) — the window closed early and no new applications can be submitted. The official Arbitrum Foundation blog still lists the original Dec 6, 2026 deadline. The 12-week program with Robinhood Chain proceeds as planned (kickoff Jan 5, 2027, Demo Day Mar 25, 2027, up to $100,000 in prizes for the top teams). Still open: Base Stocks Maxxing closes Dec 12, Prezenti Season 3 closes Dec 29, and the Uniswap Foundation Security Fund January cohort closes Jan 7, 2027.",
     "title": "Arbitrum Mentorship Cohort 2 applications have closed",
     "url": "https://blog.arbitrum.foundation/arbitrum-mentorship-program-cohort-2-applications-now-open/"
