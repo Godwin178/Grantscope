@@ -8,7 +8,7 @@ interface Program {
   name: string;
   chain: string;
   funder: string;
-  status: "open" | "paused" | "between-rounds";
+  status: "open" | "paused" | "between-rounds" | "closed";
   maxAmount: string;
   funds: string;
   link: string | null;
@@ -22,6 +22,7 @@ const STATUS_LABEL: Record<Program["status"], string> = {
   open: "Open",
   paused: "Paused",
   "between-rounds": "Between rounds",
+  closed: "Closed",
 };
 
 export default function HomePage() {

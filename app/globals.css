@@ -186,6 +186,11 @@ a {
   color: var(--gray);
 }
 
+.badge-closed {
+  background: rgba(224, 92, 92, 0.15);
+  color: var(--red);
+}
+
 .program-meta {
   display: flex;
   gap: 18px;
