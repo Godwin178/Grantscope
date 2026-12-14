@@ -110,14 +110,14 @@
   {
     "chain": "Ethereum",
     "funder": "CoW DAO",
-    "funds": "Grants for SDKs, integrations, solver tooling and research that advance CoW Protocol — intent-based trading and batch auctions on Ethereum mainnet. Apply by posting on the CoW forum; the Grants Committee votes on Snapshot over three days.",
+    "funds": "Grants for SDKs, integrations, solver tooling and research that advance CoW Protocol — intent-based trading and batch auctions on Ethereum mainnet. The Grants Program is winding down: new funding requests are no longer taken through the committee — they are considered case by case as a CIP (CoW DAO governance proposal) or as a direct proposal to the core team.",
     "id": "cow-dao-grants",
-    "lastVerified": "2026-11-26",
-    "link": "https://docs.cow.fi/governance/grants/how-to-apply",
+    "lastVerified": "2026-12-14",
+    "link": "https://forum.cow.fi/t/moving-to-greener-pastures-winding-down-the-cow-grants-program/3846",
     "maxAmount": "Varies by proposal",
     "name": "CoW DAO Grants",
-    "notes": "Open, rolling applications under the 2026 mandate (CIP-82); grants treasury on Ethereum Mainnet. Paid by milestone, monthly after technical review. A steward is assigned to approved grants.",
-    "status": "open"
+    "notes": "WINDING DOWN: announced 2026-12-07 on the official CoW forum ('Moving to Greener Pastures: Winding Down the CoW Grants Program'). The program will not be renewed for 2027; the current CIP-82 mandate is the last one and ends at the end of January 2027. From Dec 7, new funding requests have two routes only: a CIP through CoW DAO governance (forum draft, discussion, Snapshot vote) or a direct proposal to the core team (message MooKeeper on the forum or Discord). Grants in progress will be finished under their existing terms, existing commitments (including vesting streams and maintenance periods past January 2027) are honored, and unused funds in the Grants Safe — including COW reserved for volume incentives — return to the CoW DAO treasury. Verified on the official CoW forum thread, crawled 2026-12-14.",
+    "status": "closed"
   },
   {
     "chain": "Ethereum",
