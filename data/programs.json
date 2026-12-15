@@ -157,6 +157,18 @@
   },
   {
     "chain": "Ethereum",
+    "funder": "Lido DAO (Community Staking Grants committee)",
+    "funds": "Grants capped at $10,000 for grassroots initiatives benefiting Lido community operators, home stakers and the broader Ethereum staking ecosystem: community resources (guides and tutorials), Lido/Ethereum staking community events, research on Community Staking, and integrations & analytics for home stakers and independent operators (e.g. integrating CSM or SimpleDVT). No application form: pitch a committee member via Lido Discord or the CSM Product Manager; requests over $10,000 or out of scope are redirected to LEGO.",
+    "id": "lido-community-staking-grants",
+    "lastVerified": "2026-12-15",
+    "link": "https://operatorportal.lido.fi/community-lifeguards-initiative",
+    "maxAmount": "Up to $10,000",
+    "name": "Lido Community Staking Grants",
+    "notes": "Added to the registry 2026-12-15. Rolling applications, no deadline published; total quarterly budget $50,000, grants capped at $10,000 each. Process: reach out to a committee member (Lido Discord, or the CSM Product Manager on Telegram/X), committee evaluation and internal vote, funds sent in DAI on Ethereum Mainnet, completion report at the end. Caveat: narrow scope - only work benefiting community/home stakers and Lido Community Staking qualifies, not general Ethereum products; larger or out-of-scope asks go to Lido LEGO instead. Verified live on the official Lido operator portal (operatorportal.lido.fi/community-lifeguards-initiative, crawled 2026-12-15).",
+    "status": "open"
+  },
+  {
+    "chain": "Ethereum",
     "funder": "Rocket Pool DAO",
     "funds": "Grants, bounties and retrospective awards for work that makes it easier or more attractive to become a Rocket Pool node operator, operate a node, mint rETH, or hold/use rETH — node-operator tooling, rETH minting, education and research. Apply by posting the GMC template in the round's thread on the Rocket Pool governance forum.",
     "id": "rocket-pool-gmc",
