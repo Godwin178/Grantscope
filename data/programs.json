@@ -169,6 +169,18 @@
   },
   {
     "chain": "Ethereum",
+    "funder": "Lido DAO (LEGO)",
+    "funds": "RFP grants, expected well below $50,000 (Boulder-size in LEGO terms), for open-source Ethereum validator signers that keep the validator key inside a hardware boundary the operator controls - CPU TEEs on the operator's own servers, Arm TrustZone boards, microcontrollers with a secure element, or on-prem HSMs. The signer must be usable by any Ethereum validator and work with at least 3 consensus clients over the standard remote-signing API. Paid in stablecoins: 25% on approval, 50% after meeting the RFP appendix and 30 days of live duties, 25% over the first 9 months of maintenance.",
+    "id": "lido-lego-validator-signer-rfp",
+    "lastVerified": "2026-12-15",
+    "link": "https://research.lido.fi/t/rfp-open-ethereum-validator-signers-for-on-prem-and-isolated-hardware/12209",
+    "maxAmount": "Well below $50,000 expected (Boulder-size cap)",
+    "name": "Lido LEGO Validator Signer RFP",
+    "notes": "Added to the registry 2026-12-15. RFP published 2026-11-18 on the official Lido research forum; no deadline, proposals reviewed as they come, LEGO Council decides. AMENDMENT 1 (2026-12-14): signers must now support leanXMSS, Ethereum's planned post-quantum validator signature scheme - BLS-only signers will not be funded, no grants have been approved yet, existing teams must re-apply explicitly, and first decisions on re-applied proposals will not come before mid-January 2027. New proposals under the amended terms are welcome: post a short proposal in Community Grants / Initiatives and link it in the RFP thread. Caveat: highly specialised - on-prem hardware-isolated signing, open-source code, signed reproducible releases, a threat model, and an 18-month maintenance commitment (grant pays the first 9 months) are all required. Verified live on the official Lido research forum RFP thread and its Dec 14 amendment (crawled 2026-12-15).",
+    "status": "open"
+  },
+  {
+    "chain": "Ethereum",
     "funder": "Rocket Pool DAO",
     "funds": "Grants, bounties and retrospective awards for work that makes it easier or more attractive to become a Rocket Pool node operator, operate a node, mint rETH, or hold/use rETH — node-operator tooling, rETH minting, education and research. Apply by posting the GMC template in the round's thread on the Rocket Pool governance forum.",
     "id": "rocket-pool-gmc",
