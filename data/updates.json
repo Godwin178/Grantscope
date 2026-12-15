@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-14",
+    "detail": "TheDAO Security Fund's Round Two has moved into its community co-funding phase. Per TheDAO's official announcement, initiatives had to qualify for the ETHSecurity Badge ballot by Nov 25, 2026 (at least 25% of budget pledged or donated, no more than $200,000 left for TheDAO to cover), badge holders then voted in S/A/B tiers over TheDAO's 400 ETH pool (about $700k when voting opened), and the final B-Tier results were due Dec 11, 2026 — deciding which initiatives TheDAO funds. From Dec 11 to Jan 31, 2027, initiatives not funded by TheDAO can continue to be funded by the community on the public board; initiatives that missed the Nov 25 cutoff can keep raising with the fund's support until the end of January, but they will not get funding from TheDAO. Honest caveat: this is co-funding for Ethereum security work, not a one-off grant, nothing starts until an initiative is fully funded, and it does not pay for your own audits. Still open: Giveth Winter QF nominations close Dec 22, Shutter DAO Impact Pilot Round 2 evidence deadline Dec 21, Prezenti Season 3 closes Dec 29, and Rocket Pool GMC Round 44 and the Uniswap Foundation Security Fund January cohort close Jan 7, 2027.",
+    "title": "TheDAO Security Fund Round Two: TheDAO-funded vote decided — community co-funding continues to Jan 31",
+    "url": "https://paragraph.com/@thedao.fund/voting-is-live-which-security-initiatives-will-make-s-tier"
+  },
+  {
+    "date": "2026-12-14",
     "detail": "The Giveth Winter QF Round matching pool is now 75,000 USDC, per the official Giveth Winter QF Round Guide (verified Dec 14, 2026) — up from the $60,000+ announced in official Giveth news on Dec 4 (Wintermute's $50K sponsorship plus $10K from Giveth matching pool donors), and Giveth says it is still raising more through the Giveth Matching Pool. The round runs Dec 16, 2026 – Jan 10, 2027, and project nominations by Givers NFT holders stay open until Dec 22, 2026 (11:59pm ET). To join, a project must be GIVbacks-eligible, be nominated by a Givers NFT holder, and add wallet addresses for all supported networks. Still open: Shutter DAO Impact Pilot Round 2 evidence deadline Dec 21, Prezenti Season 3 closes Dec 29, and Rocket Pool GMC Round 44 and the Uniswap Foundation Security Fund January cohort close Jan 7, 2027.",
     "title": "Giveth Winter QF matching pool grows to 75,000 USDC",
     "url": "https://giveth.notion.site/Winter-QF-Round-Guide-4013ab28d48c80799492eb065cf6dbb8"

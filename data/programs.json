@@ -134,13 +134,13 @@
   {
     "chain": "Ethereum",
     "funder": "TheDAO Security Fund",
-    "funds": "Co-funding for Ethereum security initiatives — compilers, wallets, signing flows, formal verification, incident response, core protocol and L2 security. Propose an initiative as an RFP or grant on the public board; backers pledge, and ETHSecurity Badge holders allocate the fund's remaining budget. Nothing starts until an initiative is fully funded. Not a one-off grant, and it does not pay for your own audits.",
+    "funds": "Co-funding for Ethereum security initiatives — compilers, wallets, signing flows, formal verification, incident response, core protocol and L2 security. Round Two's ETHSecurity Badge vote has now decided which initiatives TheDAO's 400 ETH pool funds; initiatives not funded by TheDAO can continue raising community co-funding on the public board until Jan 31, 2027. Nothing starts until an initiative is fully funded. Not a one-off grant, and it does not pay for your own audits.",
     "id": "thedao-security-fund",
-    "lastVerified": "2026-11-27",
+    "lastVerified": "2026-12-14",
     "link": "https://thedao.fund",
     "maxAmount": "Varies by initiative",
     "name": "TheDAO Security Fund",
-    "notes": "Round Two open Sep 15, 2026 – Jan 31, 2027. Endowment of ~69,000 staked ETH (rewards ~1,800 ETH/year); 134 projects supported with 1000+ ETH so far. Apply by drafting an initiative and submitting at initiatives.thedao.fund/submit; approved initiatives go on the public board for backer pledges. Milestone deliveries are reviewed by a technical reviewer and paid within 14 days of acceptance.",
+    "notes": "Round Two runs Sep 15, 2026 – Jan 31, 2027, but its TheDAO-funded phase has closed: initiatives had to qualify for the ballot by Nov 25, 2026 (at least 25% of budget pledged/donated, no more than $200,000 left for TheDAO to cover), ETHSecurity Badge holders voted in S/A/B tiers, and the final B-Tier results were due Dec 11, 2026, deciding which initiatives TheDAO's 400 ETH pool (about $700k when voting opened) funds. From Dec 11 to Jan 31, 2027, initiatives not funded by TheDAO can continue to be funded by the community on the public board; initiatives that missed the Nov 25 cutoff can keep raising with the fund's support until end of January but will not get funding from TheDAO. Endowment of ~69,000 staked ETH (rewards ~1,800 ETH/year). Milestone deliveries are reviewed by a technical reviewer and paid within 14 days of acceptance. Verified on TheDAO's official announcement (paragraph.com/@thedao.fund, published Nov 17, 2026, updated Dec 4) and the live initiatives board.",
     "status": "open"
   },
   {
