@@ -634,5 +634,17 @@
     "name": "Quack AI Q402 Grant Program",
     "notes": "Added to the registry 2026-12-16. 2026 grant program live on the official Q402 grant page (q402.quackai.ai/grant) with an open application form on the page; Quack AI says it reviews every application within 3 to 5 business days and replies by email or Telegram. Q402 runs natively on 12 EVM chains — BNB Chain, Ethereum, Mantle, Avalanche, Injective, X Layer, Stable, Monad, Scroll, Arbitrum, Base and Robinhood Chain — through one API, using EIP-712 and EIP-7702 so users and their agents pay without native-token gas prompts. The application form also offers a $5,000+ ask option above the published Builder tier. Caveat: credits only, not cash — the grant pays relay/gas costs for gasless stablecoin-payment products built on Q402, so it only helps teams whose product fits those rails; no deadline published. Verified live on the official Q402 grant page (crawled 2026-12-16).",
     "status": "open"
+  },
+  {
+    "chain": "Ethereum",
+    "funder": "Procur3",
+    "funds": "Audit grant covering part of a smart contract audit or penetration test invoice booked through Procur3: 10% of the final invoice for engagements of $1,000-$10,000, 5% for $10,000.01-$100,000, and 5% of the first $100,000 above that, capped at $5,000 per engagement, from a $100,000 pool. Not a cash grant - the grant is deducted from the audit firm's final invoice.",
+    "id": "procur3-audit-grants",
+    "lastVerified": "2026-12-16",
+    "link": "https://procur3.io/blog/procur3-100k-audit-grants",
+    "maxAmount": "Up to $5,000 (up to 10% of audit invoice)",
+    "name": "Procur3 Audit Grants",
+    "notes": "Added to the registry 2026-12-16. Announced on the official Procur3 blog Dec 16, 2026: post your audit or penetration-test scope free on Procur3 and award a firm between Dec 15, 2026 and Jan 7, 2027; no application or claim form - the grant is applied to the final invoice at report handover, and the final report must be uploaded by Mar 7, 2027. Any chain qualifies, explicitly including Ethereum, Base and BNB Chain. $100,000 pool across all chains, first come first served by award date; one grant per engagement. Caveat: not a cash grant - it only reduces an audit invoice you are already paying, foundations/ecosystem programmes/enterprise customers are not eligible, and bug bounties, audit competitions, monitoring and AI scans do not count. Verified live on the official Procur3 announcement (crawled 2026-12-16 12:20 UTC).",
+    "status": "open"
   }
 ]
