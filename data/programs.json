@@ -124,12 +124,12 @@
     "funder": "1inch DAO",
     "funds": "Milestone-based grants up to $50,000 in USDC for novel trading strategies on 1inch's Aqua shared-liquidity layer and new swapVM instructions — dynamic-fee AMMs, oracle-based pricing and market-making, cross-chain or multi-asset strategies, RWA/LST strategies. In exchange, teams share a percentage of the strategy's revenue with the 1inch DAO from the first dollar (team-proposed, committee-reviewed; buyout option after 3 years). Not a no-strings grant — read the revenue-share terms. KYC/KYB required.",
     "id": "aqua-revenue-stream-incubator",
-    "lastVerified": "2026-11-27",
-    "link": "https://gov.1inch.network/t/1inch-dao-aqua-revenue-stream-incubator-build-a-funded-revenue-sharing-strategy-on-aqua/965",
+    "lastVerified": "2026-12-19",
+    "link": "https://gov.1inch.network/t/1ip-xx-aqua-incubator-reallocate-uncommitted-grant-funds-to-a-security-audit-pool/1025",
     "maxAmount": "Up to $50,000",
     "name": "1inch Aqua Revenue Stream Incubator",
-    "notes": "Announced 2026-07-07 by 1inch DAO; $436,000 total pool, 8–10 teams expected. Rolling applications via Notion form; reviewed by StableLab, DAOPlomats and Arana Digital (2-of-3 approval). Aqua runs on Ethereum, Base, Optimism, Arbitrum and Polygon (same contract address). Still active in Nov 2026 — applicants following up on the official forum thread as recently as Nov 20. Novelty is the #1 screen; hackathon teams with a PoC welcome; solo builders accepted with real DeFi/smart-contract experience.",
-    "status": "open"
+    "notes": "INTAKE PAUSED: new applicant intake was paused on 2026-09-17 so the programme could close out teams already in the pipeline, per the Programme Steward's official 1inch governance update (updated 2026-11-26, verified 2026-12-19). Four teams have been approved at $50,000 each (Aqua0, Bleu, Steer Finance and 1delta), leaving $200,000 of the $400,000 grant allocation uncommitted. A draft proposal would move $150,000 of that balance to a security audit pool for the four approved strategies and hold $50,000 in reserve for one further strategy grant; the reallocation vote outcome was not verified in this check, so do not treat the audit pool as approved. Announced 2026-07-07 by 1inch DAO; $436,000 total programme allocation including $36,000 stewardship. Aqua runs on Ethereum, Base, Optimism, Arbitrum and Polygon. Novelty is the #1 screen; revenue-share and KYC/KYB terms apply.",
+    "status": "paused"
   },
   {
     "chain": "Ethereum",
@@ -268,23 +268,23 @@
     "funder": "Ink Foundation",
     "funds": "Spark grants for builders launching apps and infrastructure on Ink (Kraken's L2).",
     "id": "ink-spark",
-    "lastVerified": "2026-11-26",
-    "link": null,
+    "lastVerified": "2026-12-19",
+    "link": "https://docs.inkonchain.com/ink-builder-program/overview",
     "maxAmount": "$500 – $20,000",
     "name": "Ink Spark",
-    "notes": "Rolling applications.",
-    "status": "open"
+    "notes": "CLOSED: Ink's official Builder Program docs now state that Spark, Forge, Echo and the InkWorks accelerator are closed to new applications and that Ink does not currently run an open grants program (verified 2026-12-19). Live Ink projects can still request ecosystem listing, promotion/co-marketing and office hours through Ink's support routes, but Spark is no longer an open grant application route. No reopening date is published.",
+    "status": "closed"
   },
   {
     "chain": "Ink",
     "funder": "Ink Foundation",
     "funds": "Milestone-based grants for teams scaling real products on Ink (Kraken's L2) — the flagship track of the Ink Builder Program, for teams with live traction and a clear plan to grow.",
     "id": "ink-forge",
-    "lastVerified": "2026-11-27",
+    "lastVerified": "2026-12-19",
     "link": "https://docs.inkonchain.com/ink-builder-program/overview",
     "maxAmount": "Up to $200,000",
     "name": "Ink Forge",
-    "notes": "Added to the registry 2026-11-27. CLOSED to new applications the same day: the official Forge docs page states 'Forge is no longer accepting applications' and directs teams to Inkworks (ink.works), Ink's new flagship builder program. The track description remains on Ink's docs, but the application route is closed.",
+    "notes": "CLOSED: Ink's official Builder Program docs state that Spark, Forge, Echo and the InkWorks accelerator are closed to new applications and that Ink does not currently run an open grants program (verified 2026-12-19). This supersedes the earlier note directing teams to Inkworks: Inkworks Cohort 01 applications are also closed. Live Ink projects can still request ecosystem listing, promotion/co-marketing and office hours, but there is no open Forge grant route and no reopening date is published.",
     "status": "closed"
   },
   {
@@ -292,12 +292,12 @@
     "funder": "Ink Foundation",
     "funds": "Cohort program for frontier builders on Ink (Kraken's L2): 6 weeks of working sessions with the Ink team and mentors, milestone-based funding, and a public launch plus a private VC demo day. 8 teams per cohort; alumni status is permanent.",
     "id": "inkworks",
-    "lastVerified": "2026-11-29",
+    "lastVerified": "2026-12-19",
     "link": "https://ink.works",
     "maxAmount": "Up to $30,000",
     "name": "Inkworks",
-    "notes": "Cohort 01 open with rolling applications (one-page form, no deck needed). Ink's new flagship builder program, replacing Forge as the application route for teams scaling on Ink. Amount now published 2026-11-28: up to $30,000 in milestone-based, non-dilutive funding per team (ink.works, INKWORKS ARSENAL — Capital). Verified on ink.works.",
-    "status": "open"
+    "notes": "CLOSED: Ink's official Builder Program docs state that the InkWorks accelerator is closed to new applications and that Ink does not currently run an open grants program (verified 2026-12-19). The linked Cohort 01 application form also returns 'This form is now closed' and accepts no submissions on a rendered check the same day. Caveat: ink.works landing-page copy still says rolling/ongoing applications and shows Apply Now links, so that page is stale or misleading; judge status by the official docs and the closed form. Cohort 01 offered up to $30,000 in milestone-based, non-dilutive funding per team. No reopening date is published.",
+    "status": "closed"
   },
   {
     "chain": "Optimism",
@@ -388,11 +388,11 @@
     "funder": "Prezenti (for the Celo Community)",
     "funds": "Grants for teams building on Celo (Ethereum L2): the Anchor pool for products with real traction (5,000+ daily transactions) and the Frontier pool for AI and agent-economy infrastructure on Celo mainnet. Paid in USDm (Mento dollar stablecoin on Celo), 20% on signing and 80% after verified milestones; KYC and a KarmaGAP profile required.",
     "id": "prezenti-grants",
-    "lastVerified": "2026-11-29",
+    "lastVerified": "2026-12-19",
     "link": "https://prezenti.xyz",
-    "maxAmount": "$25,000+ (Anchor) / $15,000+ (Frontier)",
+    "maxAmount": "$25,000+ (Anchor) / capped at $15,000 (Frontier)",
     "name": "Prezenti Grants (Celo)",
-    "notes": "Added to the registry 2026-11-28. Season 3 open Aug 12 – Dec 29, 2026. Anchor pool: stage-based grants ~$25K (10K–100K daily tx) to ~$50K (100K–500K daily tx), case-by-case above 500K daily tx; open applications via anchor.prezenti.xyz. Frontier pool: one-off grants $15,000+ USDm for AI/agent infrastructure with a working deployment on Celo mainnet (agent identity, agent-to-agent transactions, AI dev tooling, verification/trust, interoperability); apply via frontier.prezenti.xyz. Boost pool is invite-only. Caveat: high traction bar — Anchor needs 5,000+ daily transactions; Frontier needs a live Celo mainnet deployment used by other builders/agents. Note: prezenti.xyz/apply returns 404 — the real route is prezenti.xyz/grants. Verified live on prezenti.xyz and the official Anchor/Frontier forms.",
+    "notes": "Added to the registry 2026-11-28. Season 3 open Aug 12 – Dec 29, 2026. Anchor pool: stage-based grants ~$25K (10K–100K daily tx) to ~$50K (100K–500K daily tx), case-by-case above 500K daily tx; open applications via anchor.prezenti.xyz. Frontier pool: one-off grants capped at $15,000 USDm for AI/agent infrastructure with a working deployment on Celo mainnet (agent identity, agent-to-agent transactions, AI dev tooling, verification/trust, interoperability); apply via frontier.prezenti.xyz. Boost pool is invite-only. Caveat: high traction bar — Anchor needs 5,000+ daily transactions; Frontier needs a live Celo mainnet deployment used by other builders/agents. Note: prezenti.xyz/apply returns 404 — the real route is prezenti.xyz/grants. Verified live on prezenti.xyz and the official Anchor/Frontier forms. Amount correction verified 2026-12-19 on the official Celo forum Season 3 plan: Season 3 Frontier grants are capped at $15,000 (not $15,000+), with additional grants possible from reserve at Prezenti's discretion if the pipeline clearance rate rises. Season 3 applications still close Dec 29, 2026.",
     "status": "open"
   },
   {

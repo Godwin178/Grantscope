@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-19",
+    "detail": "Ink's official Builder Program docs now state that Spark, Forge, Echo and the InkWorks accelerator are closed to new applications and that Ink does not currently run an open grants program. GrantScope verified this on Dec 19, 2026 and also checked the rendered Inkworks Cohort 01 application form: it returns 'This form is now closed' and accepts no submissions. Honest caveat: the ink.works landing page still shows Apply Now and rolling/ongoing-application copy, so that page is stale or misleading; the official docs and closed form are the reliable status. Live Ink projects can still request ecosystem listing, promotion/co-marketing and office hours, but no reopening date for Spark, Forge or Inkworks is published.",
+    "title": "Ink grant routes closed: Spark, Forge and Inkworks no longer accept applications",
+    "url": "https://docs.inkonchain.com/ink-builder-program/overview"
+  },
+  {
+    "date": "2026-12-19",
+    "detail": "The 1inch Aqua Revenue Stream Incubator is no longer taking new applicants: the Programme Steward's official governance update says new applicant intake was paused on Sep 17, 2026 so the programme could close out teams already in the pipeline. Four teams have been approved at $50,000 each, leaving $200,000 of the $400,000 grant allocation uncommitted. A draft proposal would move $150,000 to a security audit pool for the four approved strategies and hold $50,000 in reserve for one further strategy grant. Honest caveat: that reallocation is a proposal, not verified as approved in this check, and the reserve does not mean general intake has reopened.",
+    "title": "1inch Aqua Incubator intake is paused - four teams approved, $200,000 uncommitted",
+    "url": "https://gov.1inch.network/t/1ip-xx-aqua-incubator-reallocate-uncommitted-grant-funds-to-a-security-audit-pool/1025"
+  },
+  {
+    "date": "2026-12-19",
+    "detail": "Prezenti Season 3 remains open until Dec 29, 2026, but GrantScope has corrected the Frontier amount: the official Celo forum Season 3 plan says Frontier grants are capped at $15,000, not $15,000+. Additional Frontier grants may be funded from reserve at Prezenti's discretion if the pipeline clearance rate rises. The Anchor pool remains for proven products with at least 5,000 daily transactions, Frontier remains for AI and agent-economy infrastructure deployed on Celo mainnet, and Boost remains referral-only. Grants are paid in USDm, 20% on signing and 80% after verified milestones; KYC and a KarmaGAP profile are required.",
+    "title": "Prezenti Season 3 correction: Frontier grants are capped at $15,000",
+    "url": "https://forum.celo.org/t/prezenti-grants-season-3-plan/13598"
+  },
+  {
     "date": "2026-12-18",
     "detail": "The dYdX community has approved moving the dYdX Grants Program directly under the dYdX Foundation: on-chain proposal 408 passed when voting closed Dec 18, 2026 at 12:09 UTC, with a final tally of about 197.55M DYDX yes, 59.94M abstain, 39 no and 0 no-with-veto, verified on the dYdX Chain governance record. Honest framing: this is not the program closing. The grants team, mandate and commitments stay the same, existing grantee agreement terms carry over with the Foundation as counterparty, and remaining program funds move to segregated Foundation wallets held separately from operating funds. Timeline: agreements assigned or ended and funds transferred during January 2027, closure of dYdX Grants Ltd. from February 2027 with completion expected May/June 2027. Applications remain rolling with no deadline. Still open: the Giveth Winter QF Round runs Dec 16 - Jan 10 with nominations open until Dec 22, Shutter DAO Impact Pilot Round 2 evidence deadline Dec 21, Prezenti Season 3 closes Dec 29, and Rocket Pool GMC Round 44 and the Uniswap Foundation Security Fund January cohort close Jan 7, 2027.",
     "title": "dYdX Grants Program transition approved - proposal 408 passed, program moves under the Foundation",
