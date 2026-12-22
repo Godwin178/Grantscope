@@ -364,12 +364,12 @@
     "funder": "Shutter DAO",
     "funds": "Retroactive grants for completed, verifiable work that materially advances a Shutter priority on BNB Chain — currently an encrypted-mempool deployment. Not funding for future plans or generic research.",
     "id": "shutter-dao-impact-pilot",
-    "lastVerified": "2026-11-29",
+    "lastVerified": "2026-12-22",
     "link": "https://forum.bnbchain.org/t/shutter-dao-impact-pilot-round-2-retroactive-grants-for-completed-bnb-chain-contributions/5731",
     "maxAmount": "Not published",
     "name": "Shutter DAO Impact Pilot",
-    "notes": "Round 2 opened 2026-11-20. Completed-work and evidence deadline 2026-12-21; awards decided by Shutter DAO vote in January 2027.",
-    "status": "open"
+    "notes": "CLOSED: Round 2's completed-work and evidence deadline was 2026-12-21, so no new Round 2 submissions can be made. Awards will be decided by Shutter DAO vote on Jan 8, 2027, with award payments on Jan 15, 2027, per the official Shutter DAO Round 2 grant guide; verified 2026-12-22 on the official BNB Chain forum announcement and the Shutter forum guide. Round 2 was announced 2026-11-20 for retroactive grants for completed, verifiable work that materially advances a Shutter priority on BNB Chain — currently an encrypted-mempool deployment. Not funding for future plans or generic research, and no per-award amount was published in the registry source.",
+    "status": "closed"
   },
   {
     "chain": "Ethereum",
