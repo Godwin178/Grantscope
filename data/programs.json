@@ -376,12 +376,12 @@
     "funder": "Giveth",
     "funds": "Quadratic funding round for public goods: donations matched from a 75,000 USDC pool, distributed by quadratic funding. No direct application form — projects get in when a Givers NFT holder nominates them.",
     "id": "giveth-winter-qf",
-    "lastVerified": "2026-12-14",
+    "lastVerified": "2026-12-23",
     "link": "https://giveth.io",
     "maxAmount": "$75,000 USDC matching pool",
     "name": "Giveth Winter QF Round",
-    "notes": "Added to the registry 2026-11-28. Winter QF Round: Dec 16, 2026 – Jan 10, 2027; nominations open Nov 19 – Dec 22, 2026 (11:59pm ET). Matching pool now 75,000 USDC per the official Giveth Winter QF Round Guide (giveth.notion.site, verified 2026-12-14), up from the $60,000+ announced in official Giveth news on Dec 4, 2026 (Wintermute $50K sponsorship plus $10K from Giveth matching pool donors); Giveth says it is still raising more through the Giveth Matching Pool. To join: create a GIVbacks-eligible project on Giveth, get nominated by a Givers NFT holder, and add wallet addresses for all supported networks (Ethereum, Gnosis, Optimism, Celo, Arbitrum, Polygon, Base). All projects in the round are GIVbacks eligible. Verified on giveth.io, the official Winter QF Round Guide and official Giveth news.",
-    "status": "open"
+    "notes": "Added to the registry 2026-11-28. Winter QF Round: Dec 16, 2026 – Jan 10, 2027; nominations were open Nov 19 – Dec 22, 2026 (11:59pm ET) and are now CLOSED — verified Dec 23, 2026 on the official Giveth Winter QF Round Guide (docs.giveth.io), which states nominations were accepted November 19 to December 22, 2026 at 11:59pm ET. New projects can no longer join the round; projects already nominated remain in the round, which runs to Jan 10, 2027, with donations matched from a 75,000 USDC pool per the official guide (verified 2026-12-14). There was no direct application form — projects got in when a Givers NFT holder nominated them, and had to be GIVbacks eligible with wallet addresses for all supported networks (Ethereum, Gnosis, Optimism, Celo, Arbitrum, Polygon, Base).",
+    "status": "closed"
   },
   {
     "chain": "Celo",
